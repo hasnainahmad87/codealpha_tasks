@@ -1,0 +1,1001 @@
+name,year,selling_price,km_driven,fuel,seller_type,transmission,owner,engine,max_power,seats
+Mercedes,2005,1745687,91517,Diesel,Dealer,Manual,First Owner,2500,158.6,7
+Toyota,2019,1235110,66450,Petrol,Dealer,Manual,First Owner,3000,265.7,5
+Audi,2012,1928845,11382,Electric,Individual,Automatic,Third Owner,1200,81.4,5
+Ford,2015,545208,203043,Petrol,Individual,Manual,First Owner,1400,122.6,5
+Mercedes,2016,1719930,222427,Petrol,Individual,Manual,Second Owner,1400,105.9,5
+Tata,2016,573085,62929,Diesel,Trustmark Dealer,Manual,First Owner,3000,229.9,4
+Honda,2008,450108,234483,Petrol,Individual,Manual,First Owner,2000,157.5,5
+Mercedes,2020,1879406,229590,Petrol,Dealer,Manual,Second Owner,1200,89.7,5
+Audi,2008,1705982,144401,Petrol,Dealer,Manual,First Owner,1500,96.0,5
+Ford,2009,164823,257677,Petrol,Dealer,Manual,First Owner,2000,144.8,8
+Toyota,2009,880570,288313,Petrol,Dealer,Manual,First Owner,2500,216.4,5
+Audi,2012,1741749,88468,Electric,Individual,Automatic,First Owner,800,69.3,5
+Audi,2014,1639418,35594,Petrol,Individual,Manual,Second Owner,1000,71.4,5
+Honda,2021,764447,192703,Diesel,Dealer,Manual,First Owner,2000,156.8,5
+BMW,2013,1322876,46033,Diesel,Individual,Manual,Third Owner,1000,67.7,5
+Ford,2018,561398,64133,CNG,Individual,Manual,Second Owner,2000,136.8,7
+Hyundai,2012,406105,74861,Petrol,Dealer,Manual,First Owner,3000,182.8,8
+Audi,2013,1333207,184362,CNG,Dealer,Manual,First Owner,1000,95.9,5
+BMW,2015,1733108,294894,Diesel,Dealer,Manual,First Owner,2000,136.9,5
+Hyundai,2005,214079,41461,Diesel,Dealer,Manual,Second Owner,1400,96.7,4
+Ford,2018,407535,79222,Diesel,Trustmark Dealer,Manual,First Owner,1000,71.2,5
+Maruti,2009,344499,113020,Diesel,Dealer,Manual,Second Owner,2000,130.2,5
+Tata,2018,316398,287370,Petrol,Dealer,Automatic,First Owner,1500,128.4,5
+BMW,2008,1109816,269865,Diesel,Individual,Manual,Second Owner,800,50.4,5
+Volkswagen,2005,579217,21609,Diesel,Trustmark Dealer,Manual,First Owner,1500,98.1,5
+Maruti,2012,358621,131513,Diesel,Dealer,Manual,Third Owner,1200,102.9,5
+Tata,2019,840704,204981,Electric,Dealer,Manual,First Owner,2000,147.2,5
+Honda,2019,590999,105211,Petrol,Dealer,Manual,First Owner,1800,159.0,5
+Mercedes,2013,2381096,187321,Electric,Dealer,Manual,First Owner,2500,205.7,5
+Toyota,2013,819544,30984,Petrol,Dealer,Automatic,First Owner,1500,105.4,7
+Volkswagen,2014,691428,119947,Petrol,Individual,Manual,Fourth & Above Owner,1000,86.0,5
+Honda,2013,186426,205894,Petrol,Dealer,Manual,First Owner,3000,194.0,7
+Ford,2007,579095,6901,Petrol,Dealer,Manual,First Owner,2500,203.6,5
+Honda,2015,398126,163624,Diesel,Individual,Manual,Second Owner,1800,139.5,5
+Mercedes,2010,1817640,223317,Petrol,Dealer,Manual,First Owner,2000,141.4,5
+Ford,2006,216594,294199,Petrol,Dealer,Automatic,First Owner,3000,252.5,5
+Volkswagen,2011,587449,169757,CNG,Dealer,Manual,Second Owner,2000,189.7,7
+Mercedes,2022,2070453,146788,Diesel,Trustmark Dealer,Automatic,First Owner,1200,119.9,5
+Hyundai,2006,441051,115099,Diesel,Dealer,Automatic,Third Owner,1800,151.8,5
+Toyota,2021,1172306,12138,CNG,Individual,Automatic,First Owner,2000,152.4,5
+Volkswagen,2015,870361,167370,Diesel,Individual,Manual,First Owner,1000,69.0,8
+Hyundai,2016,550890,24429,Petrol,Dealer,Manual,Second Owner,1200,84.3,5
+Tata,2011,566521,51200,Petrol,Trustmark Dealer,Manual,Second Owner,1400,110.8,8
+Volkswagen,2010,715008,203380,Diesel,Dealer,Manual,First Owner,1800,134.4,7
+Tata,2005,50000,249289,Petrol,Dealer,Manual,Second Owner,800,77.2,5
+Ford,2021,598140,246127,Diesel,Individual,Automatic,First Owner,3000,224.2,7
+Hyundai,2015,392641,237513,Petrol,Individual,Manual,First Owner,1500,112.4,8
+Toyota,2022,1232767,18347,Petrol,Individual,Manual,Third Owner,2000,150.7,5
+Mercedes,2021,2604281,148992,Diesel,Dealer,Manual,First Owner,3000,280.4,5
+Audi,2011,1912328,32822,Diesel,Dealer,Manual,First Owner,3000,258.1,5
+Honda,2021,593622,41108,Diesel,Individual,Manual,Second Owner,800,67.7,5
+Maruti,2013,368358,8967,Diesel,Dealer,Automatic,Fourth & Above Owner,800,58.7,4
+Toyota,2021,1042978,12871,Petrol,Dealer,Automatic,First Owner,1200,111.3,5
+Hyundai,2012,488050,226371,Petrol,Dealer,Automatic,First Owner,1800,110.8,5
+Audi,2021,1495186,209524,CNG,Dealer,Automatic,Second Owner,1000,94.8,5
+Toyota,2011,565951,206342,Diesel,Individual,Automatic,Third Owner,800,64.4,5
+Hyundai,2005,50000,165685,Petrol,Dealer,Manual,Third Owner,800,60.7,7
+BMW,2017,2073782,29179,Diesel,Trustmark Dealer,Automatic,First Owner,1500,119.8,6
+BMW,2021,1935146,252537,Petrol,Dealer,Manual,First Owner,1400,121.4,5
+Tata,2017,278022,184260,Petrol,Individual,Manual,First Owner,800,48.4,5
+Toyota,2020,745643,36262,Petrol,Dealer,Manual,Second Owner,1400,132.8,5
+BMW,2012,1544674,61545,Diesel,Dealer,Manual,Second Owner,1200,93.4,8
+Hyundai,2022,309779,235555,Diesel,Dealer,Manual,Second Owner,1000,73.7,4
+Tata,2005,93582,224894,Petrol,Dealer,Manual,Fourth & Above Owner,3000,196.6,5
+Hyundai,2018,387282,204218,CNG,Individual,Manual,First Owner,800,62.1,7
+Tata,2019,1077251,43913,Petrol,Trustmark Dealer,Automatic,First Owner,2000,159.7,7
+Toyota,2022,918916,251497,Petrol,Individual,Manual,First Owner,1400,106.6,6
+Audi,2006,1407610,178404,Petrol,Dealer,Manual,First Owner,1500,130.7,7
+Mercedes,2021,2073199,157104,Petrol,Dealer,Manual,First Owner,1500,115.3,5
+Volkswagen,2022,553577,169918,Petrol,Dealer,Manual,First Owner,800,78.8,5
+Audi,2010,1304597,191546,Diesel,Individual,Automatic,Second Owner,1800,151.1,5
+Ford,2008,668369,45936,Diesel,Individual,Manual,Third Owner,3000,276.9,5
+Hyundai,2005,76744,161866,Diesel,Trustmark Dealer,Manual,First Owner,1000,64.4,7
+Ford,2012,568185,193660,Petrol,Dealer,Automatic,First Owner,2000,151.8,5
+Audi,2011,1604667,203056,Petrol,Individual,Automatic,First Owner,1800,132.3,5
+Tata,2007,50000,226469,Petrol,Dealer,Manual,Second Owner,1500,124.2,7
+Volkswagen,2014,964668,29141,Petrol,Individual,Automatic,Second Owner,1400,132.2,5
+Volkswagen,2014,532119,138478,Diesel,Individual,Manual,Second Owner,1400,88.4,8
+Maruti,2018,565987,98359,Petrol,Individual,Manual,First Owner,1800,113.2,8
+Volkswagen,2006,724888,155363,Diesel,Individual,Manual,First Owner,1400,131.6,5
+Mercedes,2005,2150047,42568,CNG,Dealer,Automatic,First Owner,1500,102.8,5
+Volkswagen,2022,898567,98539,Petrol,Individual,Manual,Second Owner,1800,156.2,5
+Audi,2011,1798177,47851,Diesel,Dealer,Manual,Second Owner,1500,122.6,5
+Maruti,2012,458032,55823,Diesel,Individual,Manual,Third Owner,2000,186.6,5
+Audi,2005,1471720,24312,Diesel,Dealer,Manual,First Owner,3000,195.0,5
+Audi,2007,1673570,200900,Diesel,Individual,Manual,Second Owner,2000,130.4,8
+Honda,2012,358321,275555,Petrol,Trustmark Dealer,Automatic,Third Owner,2000,164.5,5
+Maruti,2019,397732,250062,Petrol,Individual,Manual,First Owner,1400,137.0,6
+Audi,2009,1152058,33371,Petrol,Individual,Manual,First Owner,800,61.3,4
+Honda,2007,860879,58022,Petrol,Individual,Automatic,Third Owner,2500,182.7,5
+Honda,2005,439989,100071,Diesel,Individual,Manual,First Owner,1400,118.0,7
+Maruti,2019,249653,183268,Petrol,Individual,Manual,Third Owner,800,77.8,5
+Ford,2012,489642,289859,CNG,Individual,Manual,Fourth & Above Owner,1500,140.2,5
+Tata,2006,200182,290749,Diesel,Dealer,Manual,Second Owner,2500,249.5,5
+Mercedes,2007,1569672,100853,Petrol,Trustmark Dealer,Manual,Second Owner,1400,85.3,6
+Tata,2018,585255,32174,Petrol,Trustmark Dealer,Manual,Second Owner,2500,161.3,5
+Volkswagen,2018,1154022,77373,CNG,Individual,Manual,Second Owner,2500,210.9,5
+Mercedes,2015,1879808,194021,Diesel,Dealer,Manual,First Owner,1200,111.4,5
+Volkswagen,2020,1021383,194718,Diesel,Dealer,Automatic,First Owner,3000,214.2,8
+Audi,2008,1645711,71017,Petrol,Individual,Automatic,First Owner,1200,83.5,7
+Hyundai,2009,338438,64037,Petrol,Dealer,Automatic,Second Owner,800,73.2,5
+Maruti,2018,402516,90818,Petrol,Individual,Automatic,First Owner,1000,62.3,7
+Mercedes,2020,2123594,7548,Petrol,Dealer,Manual,First Owner,1800,134.6,5
+Mercedes,2022,2129550,117981,Diesel,Dealer,Automatic,First Owner,1000,80.2,5
+Audi,2011,1655435,235213,Diesel,Trustmark Dealer,Manual,Second Owner,1800,148.3,5
+Ford,2014,585899,205366,Diesel,Individual,Automatic,Fourth & Above Owner,800,71.3,5
+Honda,2011,326162,155249,CNG,Individual,Manual,Fourth & Above Owner,800,59.4,5
+Audi,2005,1061320,287166,Diesel,Individual,Manual,First Owner,1500,126.8,4
+BMW,2020,2258630,107297,Petrol,Dealer,Automatic,Third Owner,3000,250.2,5
+Honda,2008,418689,137614,Petrol,Individual,Automatic,Second Owner,2500,204.8,7
+Maruti,2022,577905,223084,CNG,Dealer,Manual,First Owner,1200,102.7,5
+Honda,2006,351795,61428,Petrol,Trustmark Dealer,Automatic,Second Owner,1200,84.5,5
+Ford,2005,50000,154812,CNG,Individual,Manual,First Owner,800,50.7,7
+Honda,2019,841635,114132,Diesel,Dealer,Manual,Third Owner,1200,77.7,4
+Maruti,2009,50000,188604,Petrol,Individual,Manual,First Owner,800,55.2,5
+Ford,2015,1155487,17052,Diesel,Individual,Manual,First Owner,2500,200.0,7
+Tata,2014,409098,101689,CNG,Dealer,Automatic,Second Owner,800,74.9,5
+Mercedes,2006,1824671,179148,Diesel,Trustmark Dealer,Automatic,First Owner,1500,132.1,5
+Mercedes,2007,2099672,132743,CNG,Dealer,Automatic,First Owner,3000,274.7,5
+Volkswagen,2016,914245,263307,CNG,Dealer,Manual,Second Owner,2000,148.1,7
+Tata,2009,291943,136870,Petrol,Individual,Automatic,First Owner,1400,106.7,5
+Tata,2009,305233,285564,Petrol,Individual,Manual,Second Owner,3000,227.2,7
+Honda,2010,701619,121575,CNG,Individual,Automatic,First Owner,3000,203.0,5
+Mercedes,2013,1600732,259230,Diesel,Individual,Manual,Second Owner,1000,62.4,5
+Maruti,2006,50000,292444,Petrol,Individual,Manual,Second Owner,1800,150.5,7
+Toyota,2016,956644,11749,Petrol,Individual,Automatic,First Owner,1400,139.4,5
+Toyota,2007,393638,105131,Diesel,Dealer,Manual,Second Owner,2500,166.7,5
+Ford,2016,416490,157193,CNG,Dealer,Manual,Second Owner,2000,123.7,5
+Mercedes,2021,1652007,226019,Diesel,Dealer,Manual,Second Owner,2000,182.4,7
+Mercedes,2014,1623340,284367,Diesel,Dealer,Manual,Second Owner,3000,210.3,5
+Toyota,2018,783841,73930,Petrol,Individual,Manual,Third Owner,1500,139.8,5
+Mercedes,2021,2261361,146128,Petrol,Dealer,Manual,First Owner,1800,158.7,5
+Honda,2022,333877,291524,CNG,Dealer,Manual,First Owner,800,78.3,7
+BMW,2021,1760923,289179,Petrol,Dealer,Manual,Third Owner,1800,137.4,5
+Hyundai,2018,479292,293764,Petrol,Trustmark Dealer,Automatic,First Owner,1000,86.5,5
+Tata,2013,312423,257553,Petrol,Trustmark Dealer,Manual,First Owner,1800,141.5,5
+Volkswagen,2012,934662,196113,Diesel,Individual,Automatic,First Owner,3000,255.7,5
+Ford,2006,689056,54352,CNG,Trustmark Dealer,Automatic,First Owner,2500,195.0,5
+BMW,2017,1804932,164856,Petrol,Individual,Manual,First Owner,3000,202.6,5
+Toyota,2011,781514,4191,Petrol,Individual,Automatic,Fourth & Above Owner,2500,200.8,5
+Tata,2013,606164,105576,Diesel,Dealer,Automatic,First Owner,1200,97.4,7
+Mercedes,2015,2412777,196713,Electric,Individual,Automatic,First Owner,2500,231.1,7
+Volkswagen,2018,1147235,4631,Petrol,Individual,Manual,Fourth & Above Owner,1800,161.0,5
+Mercedes,2008,1807537,138244,Petrol,Individual,Manual,Fourth & Above Owner,1800,155.8,7
+Maruti,2017,355738,221169,Petrol,Individual,Manual,First Owner,1800,116.2,5
+Maruti,2006,167870,91353,CNG,Individual,Manual,First Owner,1200,106.6,7
+Volkswagen,2009,444110,29671,Petrol,Individual,Manual,Second Owner,800,64.0,5
+Volkswagen,2015,906463,123811,Petrol,Trustmark Dealer,Manual,Second Owner,1400,134.1,5
+Toyota,2010,985549,183503,Diesel,Dealer,Automatic,Second Owner,1800,174.2,7
+Volkswagen,2022,985787,222972,Diesel,Individual,Automatic,Third Owner,1000,62.2,7
+Honda,2014,441971,254211,Petrol,Dealer,Manual,Second Owner,2000,185.7,5
+Mercedes,2008,1528455,225033,CNG,Individual,Manual,First Owner,2000,123.0,5
+BMW,2013,1261960,220861,Petrol,Individual,Manual,Second Owner,1400,104.6,5
+Audi,2010,1337339,155544,Diesel,Dealer,Automatic,First Owner,1400,114.4,5
+Volkswagen,2006,565495,181302,Petrol,Individual,Automatic,Second Owner,800,52.7,5
+Ford,2021,724211,8099,Diesel,Dealer,Manual,Second Owner,1000,89.9,5
+Maruti,2009,193431,250686,Petrol,Individual,Manual,First Owner,3000,181.0,7
+Honda,2010,683405,57492,CNG,Dealer,Manual,First Owner,2500,166.9,5
+Tata,2016,580268,97722,Diesel,Individual,Manual,First Owner,2500,208.1,5
+Audi,2014,1884214,31111,Diesel,Dealer,Manual,First Owner,3000,265.7,5
+BMW,2010,1710820,64936,Diesel,Individual,Automatic,Second Owner,2000,193.3,5
+Audi,2012,1666534,154686,Diesel,Dealer,Automatic,First Owner,3000,264.7,5
+Volkswagen,2006,627941,224332,Petrol,Individual,Automatic,Second Owner,1000,86.9,5
+Toyota,2016,589982,202548,Petrol,Trustmark Dealer,Automatic,First Owner,1800,136.4,7
+Maruti,2017,194617,250031,CNG,Trustmark Dealer,Manual,Second Owner,1200,72.1,7
+Maruti,2011,300106,64530,Petrol,Individual,Manual,Second Owner,1800,116.7,5
+Tata,2014,190927,270932,Diesel,Individual,Automatic,Second Owner,1200,97.7,5
+Toyota,2017,1449196,29082,Electric,Dealer,Automatic,First Owner,2500,217.5,5
+Mercedes,2021,2099034,90570,Petrol,Dealer,Manual,Fourth & Above Owner,1400,107.4,7
+Hyundai,2018,649829,102015,Diesel,Dealer,Manual,First Owner,1800,160.6,7
+Honda,2006,468701,208888,Petrol,Individual,Manual,First Owner,3000,242.6,5
+Maruti,2015,440630,148603,Diesel,Trustmark Dealer,Manual,First Owner,1000,63.0,5
+Ford,2005,187017,95439,Petrol,Dealer,Manual,First Owner,1000,67.7,7
+Maruti,2008,111790,142214,Petrol,Trustmark Dealer,Manual,Fourth & Above Owner,2000,187.2,4
+Audi,2015,1609247,116053,Diesel,Individual,Manual,First Owner,1000,89.0,5
+Maruti,2012,366200,49355,Diesel,Individual,Manual,Second Owner,1000,95.8,7
+Maruti,2015,104785,202139,Diesel,Dealer,Automatic,Second Owner,1400,90.6,6
+Hyundai,2008,471885,235706,Diesel,Dealer,Manual,First Owner,3000,298.8,5
+Hyundai,2021,869638,126426,Petrol,Individual,Automatic,Second Owner,2500,170.9,5
+BMW,2011,1719700,65027,Diesel,Individual,Manual,First Owner,1000,60.5,5
+Mercedes,2012,2389769,160210,Petrol,Dealer,Automatic,First Owner,2500,249.7,5
+Ford,2007,231418,93601,CNG,Individual,Manual,First Owner,1400,99.7,5
+Maruti,2006,514288,30956,Diesel,Individual,Automatic,Third Owner,1000,86.7,5
+Maruti,2019,424153,239340,Diesel,Individual,Manual,Fourth & Above Owner,2000,134.1,6
+Honda,2009,281286,105797,CNG,Trustmark Dealer,Automatic,First Owner,1800,149.8,7
+Hyundai,2005,50000,137511,Petrol,Dealer,Automatic,First Owner,1500,144.2,5
+Ford,2008,278887,79815,Diesel,Dealer,Manual,Second Owner,800,58.2,5
+Tata,2019,509404,40279,Petrol,Individual,Manual,First Owner,1000,86.8,5
+BMW,2007,1769687,149702,CNG,Dealer,Manual,Third Owner,2500,168.8,5
+Mercedes,2015,1948109,62063,Petrol,Dealer,Manual,Second Owner,800,68.0,5
+Toyota,2021,385167,250599,Diesel,Dealer,Manual,First Owner,1200,88.1,5
+Mercedes,2017,1631109,255311,CNG,Dealer,Manual,Second Owner,1000,68.4,7
+Audi,2015,1474751,128896,Petrol,Dealer,Manual,First Owner,1500,108.8,5
+Maruti,2006,50000,167216,Petrol,Dealer,Manual,Third Owner,1400,94.0,7
+BMW,2013,1870668,223146,Diesel,Dealer,Manual,Third Owner,2000,192.2,8
+Audi,2006,982776,209432,Petrol,Dealer,Manual,First Owner,1500,113.8,5
+Ford,2013,964264,183051,Petrol,Individual,Manual,First Owner,2500,174.5,5
+Toyota,2013,623467,98661,Petrol,Individual,Manual,Fourth & Above Owner,1400,109.1,8
+Hyundai,2012,463417,174672,Petrol,Individual,Manual,Third Owner,1800,131.1,8
+BMW,2021,1796361,124257,CNG,Dealer,Manual,First Owner,1400,125.7,5
+BMW,2005,1473942,270054,Diesel,Dealer,Automatic,Second Owner,1000,98.8,4
+Maruti,2015,622822,35964,Petrol,Individual,Manual,First Owner,800,62.0,5
+Volkswagen,2012,271680,280297,Petrol,Individual,Manual,First Owner,800,75.6,8
+BMW,2014,1554886,231156,Petrol,Individual,Manual,Third Owner,2500,206.6,5
+Honda,2011,685088,109212,Petrol,Dealer,Automatic,First Owner,1400,92.8,5
+Toyota,2007,943633,40071,Petrol,Trustmark Dealer,Automatic,Third Owner,1500,131.4,7
+Toyota,2007,751734,113990,Petrol,Dealer,Automatic,First Owner,2500,201.3,4
+Honda,2022,843894,70519,Petrol,Dealer,Automatic,Second Owner,2000,172.0,5
+Tata,2009,570501,10503,Diesel,Individual,Manual,First Owner,2500,239.0,5
+Honda,2016,818974,192775,Petrol,Individual,Manual,First Owner,2500,194.0,7
+Honda,2016,696223,96457,Diesel,Dealer,Manual,Second Owner,1800,172.9,5
+Toyota,2010,461563,189938,Diesel,Dealer,Automatic,First Owner,1000,90.0,5
+Mercedes,2006,1752073,148977,Diesel,Individual,Automatic,First Owner,1800,143.2,5
+Toyota,2016,644136,46838,Diesel,Dealer,Automatic,First Owner,800,67.3,5
+Volkswagen,2009,397115,90489,Diesel,Dealer,Manual,First Owner,800,58.4,4
+Maruti,2016,711105,27806,CNG,Dealer,Automatic,Second Owner,1200,119.2,5
+Audi,2021,1685889,177072,Diesel,Individual,Manual,First Owner,1200,104.0,5
+Mercedes,2021,2050851,71119,Diesel,Dealer,Manual,Second Owner,1500,92.6,7
+Hyundai,2014,219246,186165,Diesel,Trustmark Dealer,Manual,First Owner,800,58.5,7
+Audi,2021,1550304,106432,Diesel,Individual,Manual,First Owner,1800,152.9,5
+Maruti,2019,526020,178876,Petrol,Trustmark Dealer,Manual,First Owner,2000,124.5,5
+Volkswagen,2016,812718,85080,Petrol,Trustmark Dealer,Automatic,First Owner,1200,73.1,5
+Volkswagen,2020,541145,253791,Petrol,Dealer,Manual,First Owner,1400,109.2,7
+Hyundai,2012,337142,78794,CNG,Dealer,Manual,Second Owner,1200,88.0,5
+Mercedes,2021,1658256,293985,Diesel,Dealer,Manual,Second Owner,800,62.0,5
+Tata,2009,340295,125447,CNG,Dealer,Manual,First Owner,2500,176.3,5
+Honda,2020,861061,121029,Diesel,Individual,Automatic,First Owner,1000,66.6,5
+Mercedes,2010,2084694,180830,Petrol,Dealer,Automatic,First Owner,800,70.1,5
+Tata,2012,990578,38643,Petrol,Dealer,Automatic,First Owner,2500,201.5,5
+Volkswagen,2022,927252,188921,Diesel,Dealer,Automatic,First Owner,2000,136.0,5
+Toyota,2016,906186,160116,Diesel,Trustmark Dealer,Automatic,First Owner,2000,145.6,6
+Maruti,2019,1008689,16997,Electric,Dealer,Manual,First Owner,1400,117.1,5
+Hyundai,2013,679552,99605,Petrol,Dealer,Automatic,First Owner,3000,188.7,5
+Maruti,2017,206411,226942,Diesel,Dealer,Manual,First Owner,1800,118.6,5
+Ford,2019,254632,146643,Diesel,Trustmark Dealer,Manual,First Owner,1000,62.9,5
+Ford,2014,436227,109255,Diesel,Individual,Manual,First Owner,800,74.0,5
+Mercedes,2020,2011434,261298,Diesel,Dealer,Automatic,First Owner,800,72.1,5
+Volkswagen,2011,1240454,59005,Diesel,Dealer,Automatic,First Owner,3000,270.4,5
+Volkswagen,2021,946762,218322,Petrol,Dealer,Manual,First Owner,1400,124.1,5
+Honda,2011,270001,190784,Diesel,Dealer,Automatic,First Owner,1500,130.2,5
+Honda,2018,617779,44541,Diesel,Trustmark Dealer,Automatic,First Owner,1200,94.9,5
+Honda,2019,808248,24387,CNG,Individual,Manual,First Owner,1400,120.0,7
+Toyota,2011,498859,180980,Diesel,Dealer,Manual,First Owner,2500,153.8,5
+Audi,2013,1512383,86457,Petrol,Individual,Automatic,First Owner,1400,118.8,5
+BMW,2020,1973275,145129,Petrol,Dealer,Manual,First Owner,3000,273.3,4
+Audi,2012,1978706,65028,Electric,Individual,Manual,Second Owner,3000,240.0,5
+Maruti,2022,583559,120246,Diesel,Individual,Manual,First Owner,1800,133.7,5
+Audi,2022,1655087,156930,CNG,Dealer,Manual,First Owner,1000,71.1,5
+Toyota,2011,573414,180761,Petrol,Individual,Automatic,Third Owner,2000,171.4,6
+Maruti,2007,549166,45638,Diesel,Dealer,Automatic,First Owner,3000,263.1,5
+Audi,2022,1798532,178558,Diesel,Dealer,Automatic,First Owner,1800,170.7,5
+Toyota,2014,919562,21567,CNG,Dealer,Automatic,Third Owner,1200,88.4,7
+BMW,2011,1935745,58804,Petrol,Dealer,Automatic,Second Owner,2000,181.6,7
+Audi,2021,2024784,4754,Diesel,Individual,Automatic,First Owner,1500,123.7,5
+Toyota,2018,820647,28044,Diesel,Trustmark Dealer,Manual,First Owner,800,76.3,5
+Honda,2007,290627,68260,Petrol,Individual,Manual,First Owner,1200,97.3,5
+Volkswagen,2016,762666,67912,Diesel,Individual,Manual,First Owner,1500,121.1,5
+Honda,2017,668453,257695,Diesel,Individual,Automatic,Second Owner,2000,166.2,5
+Volkswagen,2006,789821,9706,CNG,Dealer,Manual,First Owner,1200,108.0,5
+Hyundai,2007,50000,272038,Petrol,Dealer,Manual,First Owner,1800,177.5,6
+Hyundai,2009,174768,183684,Petrol,Dealer,Manual,Third Owner,1500,94.4,5
+Hyundai,2015,619276,30725,Petrol,Individual,Automatic,Fourth & Above Owner,800,49.7,5
+BMW,2012,1923773,137998,Petrol,Trustmark Dealer,Automatic,First Owner,1800,175.5,4
+Honda,2016,362567,105555,Petrol,Dealer,Manual,Second Owner,2500,203.0,7
+Volkswagen,2011,624774,262486,Diesel,Individual,Automatic,First Owner,800,67.7,5
+Toyota,2019,325184,272640,Petrol,Individual,Manual,Third Owner,1000,79.3,5
+Maruti,2021,605530,57447,CNG,Individual,Manual,First Owner,1400,89.2,5
+Toyota,2008,892551,161878,Electric,Dealer,Automatic,First Owner,1000,90.7,5
+Maruti,2017,939299,42321,Diesel,Dealer,Manual,First Owner,3000,269.7,5
+Ford,2022,947598,254113,CNG,Dealer,Automatic,First Owner,2500,181.2,5
+Toyota,2005,290152,234103,Diesel,Dealer,Manual,First Owner,2500,180.6,5
+Audi,2020,1804828,56147,Diesel,Dealer,Manual,Second Owner,1400,130.9,5
+Audi,2017,1717598,92396,Petrol,Individual,Automatic,Second Owner,1500,94.3,5
+Mercedes,2014,1965244,245839,Petrol,Dealer,Manual,First Owner,1400,133.3,5
+Honda,2016,909316,22727,Diesel,Individual,Automatic,First Owner,3000,210.8,5
+Maruti,2006,135468,240423,CNG,Individual,Automatic,First Owner,1000,83.7,4
+Maruti,2007,506250,96081,Petrol,Individual,Manual,Third Owner,2500,243.6,5
+Honda,2014,163421,242130,CNG,Dealer,Manual,Third Owner,1000,87.1,5
+BMW,2006,1482937,69056,Diesel,Individual,Manual,Fourth & Above Owner,800,61.3,8
+Mercedes,2017,1961814,135153,Petrol,Trustmark Dealer,Manual,Third Owner,1200,105.1,5
+BMW,2017,2231590,166268,Electric,Dealer,Manual,First Owner,3000,221.3,5
+BMW,2022,1804845,168807,Diesel,Dealer,Manual,First Owner,1200,85.3,5
+BMW,2007,2051125,236821,Petrol,Individual,Manual,Second Owner,3000,299.6,7
+Honda,2011,406232,81102,Diesel,Dealer,Manual,Third Owner,2000,180.1,7
+BMW,2018,1909299,157570,Petrol,Dealer,Automatic,First Owner,800,68.6,5
+Audi,2021,1761537,77865,Diesel,Dealer,Automatic,First Owner,1500,111.3,5
+Hyundai,2016,931711,163728,Petrol,Dealer,Automatic,Second Owner,3000,185.9,5
+Ford,2020,395520,68695,Petrol,Individual,Manual,First Owner,1200,73.5,5
+Maruti,2016,848235,118235,Electric,Dealer,Automatic,First Owner,3000,246.5,6
+Maruti,2019,640194,109777,Diesel,Individual,Manual,Second Owner,1500,135.7,5
+Ford,2014,976390,20033,Petrol,Individual,Automatic,First Owner,3000,244.5,5
+Honda,2011,735080,142877,Petrol,Individual,Automatic,First Owner,1800,168.5,6
+Toyota,2009,255531,167923,CNG,Individual,Manual,Second Owner,3000,184.0,7
+Honda,2005,708599,27832,Petrol,Individual,Automatic,Second Owner,2000,149.3,5
+Maruti,2021,515116,195509,Petrol,Dealer,Automatic,Fourth & Above Owner,2000,139.0,5
+Maruti,2007,575634,146016,Petrol,Individual,Automatic,First Owner,2500,194.7,5
+Ford,2017,358934,283017,Petrol,Individual,Automatic,First Owner,2000,125.8,7
+BMW,2018,2089701,41372,Diesel,Individual,Manual,Second Owner,3000,294.5,7
+Honda,2022,596817,90464,Diesel,Individual,Manual,First Owner,3000,206.8,5
+Volkswagen,2008,521341,147451,Petrol,Dealer,Manual,First Owner,1800,174.4,5
+Ford,2022,742576,118322,Diesel,Dealer,Automatic,Second Owner,2000,154.1,7
+Audi,2009,1666567,168823,Petrol,Individual,Manual,First Owner,1000,99.4,5
+Maruti,2020,1309995,221894,Electric,Dealer,Automatic,First Owner,3000,246.5,5
+Ford,2005,338707,268254,Electric,Individual,Manual,First Owner,800,77.8,7
+Honda,2018,302510,275231,Petrol,Dealer,Manual,First Owner,800,48.2,5
+Maruti,2019,500233,101483,CNG,Dealer,Manual,First Owner,1200,107.9,5
+Toyota,2013,962449,10596,Diesel,Dealer,Automatic,First Owner,1800,173.0,7
+Ford,2019,533157,235627,Petrol,Dealer,Manual,Second Owner,1500,98.4,6
+Mercedes,2021,1811319,108539,Petrol,Individual,Manual,Third Owner,1000,63.8,5
+Maruti,2008,389213,19313,Petrol,Dealer,Manual,First Owner,3000,230.9,5
+Honda,2016,496542,198621,Diesel,Trustmark Dealer,Manual,First Owner,1400,136.3,5
+Hyundai,2009,664291,115914,Electric,Individual,Manual,First Owner,1400,114.4,5
+Volkswagen,2009,774742,24705,Diesel,Dealer,Automatic,First Owner,1500,121.6,5
+Tata,2015,431689,199436,CNG,Individual,Manual,Second Owner,2500,164.1,6
+BMW,2010,1537113,104892,Diesel,Individual,Manual,Second Owner,1400,84.0,5
+Tata,2011,528363,210717,Diesel,Individual,Automatic,Second Owner,1500,138.6,5
+Honda,2018,532351,265167,Diesel,Dealer,Automatic,First Owner,1400,88.9,5
+Audi,2015,1860573,120654,Petrol,Individual,Manual,First Owner,1800,153.6,8
+Audi,2017,1436552,191868,Diesel,Individual,Manual,First Owner,1200,115.9,5
+Hyundai,2006,385996,81073,Diesel,Dealer,Automatic,First Owner,2500,170.9,5
+BMW,2011,1705374,65429,Petrol,Dealer,Automatic,Second Owner,1800,155.9,5
+Mercedes,2008,1990610,105195,Diesel,Individual,Automatic,Fourth & Above Owner,1500,94.7,5
+Hyundai,2012,384564,193699,Petrol,Dealer,Manual,First Owner,1000,84.2,5
+Tata,2017,455966,34848,Diesel,Individual,Manual,Second Owner,2000,133.1,5
+Hyundai,2018,528452,290910,Diesel,Dealer,Automatic,First Owner,1000,89.4,5
+Tata,2014,149364,69099,Petrol,Trustmark Dealer,Manual,First Owner,800,57.6,5
+Maruti,2015,680486,70122,Petrol,Individual,Manual,Second Owner,2000,157.1,5
+Audi,2006,1586841,148159,Petrol,Dealer,Automatic,First Owner,1500,126.0,5
+Maruti,2013,673270,49868,CNG,Dealer,Automatic,First Owner,800,53.5,5
+Volkswagen,2021,632921,120119,Petrol,Individual,Manual,Second Owner,1400,125.5,5
+BMW,2007,1393714,269787,CNG,Individual,Automatic,Third Owner,1400,100.9,5
+Mercedes,2010,2176460,299871,Petrol,Individual,Manual,First Owner,2000,173.0,5
+Tata,2009,760661,110079,Electric,Dealer,Manual,First Owner,3000,199.0,5
+Mercedes,2009,1805980,17029,Electric,Dealer,Automatic,Third Owner,1000,87.5,5
+Tata,2019,159917,247353,Petrol,Dealer,Manual,Second Owner,800,52.1,5
+Honda,2021,392560,195718,Diesel,Individual,Manual,Second Owner,1000,77.0,5
+Hyundai,2013,683597,69926,Petrol,Dealer,Automatic,First Owner,2000,139.8,8
+Volkswagen,2007,430709,138069,Diesel,Dealer,Manual,Third Owner,1800,161.9,7
+Audi,2021,1598686,43092,Petrol,Individual,Manual,First Owner,1400,98.7,5
+Tata,2014,274357,153889,Petrol,Trustmark Dealer,Automatic,Second Owner,800,76.2,5
+Mercedes,2007,1512636,169933,Petrol,Dealer,Automatic,First Owner,800,76.5,5
+Volkswagen,2022,1012124,14428,Petrol,Dealer,Automatic,Second Owner,1500,101.8,5
+Toyota,2022,761681,176006,Petrol,Individual,Automatic,First Owner,800,67.6,4
+Toyota,2021,444735,247627,Diesel,Individual,Manual,First Owner,2000,127.0,5
+Maruti,2007,546045,246439,Electric,Dealer,Automatic,First Owner,800,60.5,5
+Audi,2007,1353190,142330,Petrol,Trustmark Dealer,Manual,First Owner,800,70.8,7
+Honda,2010,578433,58775,Diesel,Individual,Automatic,Second Owner,1000,86.4,5
+Mercedes,2017,1799312,213652,Petrol,Dealer,Manual,Third Owner,1200,102.0,7
+Hyundai,2019,223188,268613,Diesel,Dealer,Manual,Fourth & Above Owner,800,57.0,7
+Hyundai,2013,685884,291998,CNG,Individual,Manual,First Owner,3000,225.4,5
+Mercedes,2008,2186020,138328,CNG,Individual,Manual,Second Owner,2500,160.3,5
+BMW,2018,2073608,256158,Electric,Dealer,Automatic,Second Owner,1500,133.1,5
+Honda,2009,500667,77256,Petrol,Individual,Manual,First Owner,1000,80.2,5
+Volkswagen,2006,663968,133723,Diesel,Individual,Manual,First Owner,1500,132.5,5
+Tata,2015,125292,182360,Diesel,Dealer,Manual,Second Owner,1800,125.9,5
+BMW,2013,1426510,290530,Petrol,Individual,Manual,Third Owner,800,58.4,5
+Tata,2007,415403,243634,Electric,Trustmark Dealer,Automatic,Second Owner,1400,102.7,7
+Tata,2013,669449,34787,Petrol,Dealer,Automatic,First Owner,3000,183.1,5
+BMW,2007,1773407,22621,Diesel,Dealer,Automatic,First Owner,1000,73.6,8
+Maruti,2006,439488,78984,Petrol,Dealer,Automatic,First Owner,1500,138.2,5
+Toyota,2016,314044,297195,Petrol,Individual,Automatic,Second Owner,800,76.7,7
+Tata,2014,546847,31447,Diesel,Trustmark Dealer,Manual,Second Owner,1400,113.0,5
+BMW,2013,1603461,129046,Diesel,Dealer,Automatic,First Owner,1400,109.5,5
+BMW,2019,1640254,216002,Petrol,Individual,Automatic,Third Owner,1800,110.2,7
+Ford,2012,795165,162326,Petrol,Individual,Manual,First Owner,3000,285.5,5
+Maruti,2009,407615,117859,Diesel,Individual,Automatic,Fourth & Above Owner,1200,72.6,5
+Audi,2015,1751709,189490,Petrol,Dealer,Automatic,First Owner,3000,293.4,5
+Ford,2006,449896,4471,Petrol,Dealer,Manual,First Owner,1800,143.2,5
+Ford,2019,468638,239404,CNG,Dealer,Manual,First Owner,2000,147.4,5
+Mercedes,2010,1801755,121312,Diesel,Individual,Manual,First Owner,1000,97.0,6
+Toyota,2012,299221,227876,Petrol,Dealer,Automatic,First Owner,1800,109.8,5
+BMW,2009,1580898,140401,Diesel,Trustmark Dealer,Automatic,Second Owner,1800,149.9,5
+Toyota,2020,638396,166937,Diesel,Dealer,Manual,Second Owner,1000,82.0,7
+Honda,2022,786451,47850,CNG,Dealer,Automatic,Second Owner,1000,68.8,5
+Mercedes,2010,1261842,244306,Diesel,Individual,Manual,First Owner,1000,77.2,5
+Audi,2009,1429855,94808,Petrol,Individual,Manual,First Owner,800,68.9,6
+Toyota,2020,1113288,138469,Petrol,Dealer,Automatic,First Owner,1500,133.6,5
+Hyundai,2017,654626,229981,Petrol,Dealer,Automatic,Second Owner,2500,150.1,5
+Tata,2009,455418,167597,Diesel,Trustmark Dealer,Manual,First Owner,1000,97.5,5
+Honda,2017,676366,54072,Petrol,Dealer,Manual,Third Owner,1500,99.9,5
+Maruti,2021,410112,222178,Diesel,Dealer,Manual,Second Owner,2500,173.4,5
+Audi,2022,1837710,84820,Petrol,Individual,Manual,First Owner,1500,105.8,5
+Honda,2012,614669,24284,Petrol,Dealer,Manual,First Owner,1000,61.5,7
+Tata,2017,421861,84369,CNG,Dealer,Manual,First Owner,1200,77.9,5
+Mercedes,2007,1937562,288266,Petrol,Dealer,Manual,First Owner,1800,179.0,5
+Tata,2012,129567,213978,Petrol,Dealer,Manual,Third Owner,1500,108.9,8
+Ford,2006,50000,63812,Diesel,Dealer,Manual,Third Owner,1400,90.5,5
+Tata,2012,420269,271143,Petrol,Dealer,Manual,First Owner,1400,90.0,7
+Ford,2017,627448,285580,Diesel,Dealer,Automatic,Second Owner,1500,133.2,5
+Mercedes,2017,2166127,134168,Diesel,Dealer,Automatic,Second Owner,1000,94.2,7
+Volkswagen,2005,824034,245809,Petrol,Individual,Manual,Second Owner,3000,210.8,4
+Ford,2010,544911,253164,Diesel,Dealer,Manual,First Owner,1000,60.8,5
+Maruti,2020,83059,246317,Diesel,Dealer,Manual,First Owner,1000,68.9,5
+Tata,2012,149280,289345,Petrol,Individual,Manual,First Owner,3000,186.8,5
+Tata,2005,216416,151787,Petrol,Individual,Manual,Second Owner,1200,77.0,7
+Maruti,2020,872192,161381,Petrol,Dealer,Manual,First Owner,2000,154.5,5
+Hyundai,2013,443656,147150,CNG,Trustmark Dealer,Manual,First Owner,1400,96.9,5
+BMW,2017,2021478,6105,Petrol,Dealer,Automatic,Third Owner,1800,145.1,6
+Volkswagen,2015,534189,265983,Diesel,Dealer,Manual,Second Owner,1400,98.2,5
+Audi,2017,1781290,69920,Diesel,Individual,Manual,Third Owner,2000,195.2,5
+Ford,2014,513185,43821,Diesel,Individual,Automatic,First Owner,800,77.0,5
+Maruti,2008,386248,126736,Petrol,Dealer,Manual,First Owner,1200,99.2,5
+Mercedes,2010,1811589,18069,Petrol,Dealer,Manual,Third Owner,1200,89.0,5
+Ford,2011,547351,8531,Diesel,Individual,Manual,First Owner,800,60.2,8
+BMW,2009,1755344,139808,Petrol,Dealer,Manual,First Owner,1800,137.7,5
+Mercedes,2015,2220057,139782,Petrol,Trustmark Dealer,Automatic,First Owner,3000,267.3,5
+Honda,2017,794217,68155,Petrol,Dealer,Manual,First Owner,2500,195.2,7
+Tata,2014,780200,63424,Petrol,Individual,Manual,First Owner,2000,188.5,5
+Honda,2014,874389,133503,CNG,Individual,Manual,Third Owner,2500,244.4,5
+Ford,2015,255976,206675,Petrol,Individual,Manual,Third Owner,1800,132.2,5
+BMW,2011,2059604,169553,Petrol,Individual,Automatic,Third Owner,3000,247.3,5
+Volkswagen,2022,1066568,141629,Petrol,Individual,Automatic,First Owner,1200,76.6,5
+Ford,2008,707814,132234,Diesel,Dealer,Manual,First Owner,3000,204.1,5
+Maruti,2006,214937,20675,Diesel,Dealer,Manual,First Owner,1400,107.2,5
+Toyota,2018,657026,74997,Petrol,Dealer,Manual,Third Owner,2000,136.5,6
+Ford,2017,1157867,149087,Diesel,Individual,Automatic,First Owner,3000,285.2,5
+Tata,2016,78505,232390,Diesel,Individual,Manual,Second Owner,1000,66.3,7
+Tata,2011,192518,141905,CNG,Dealer,Manual,Second Owner,1000,78.2,4
+Ford,2006,659027,271040,Diesel,Dealer,Manual,First Owner,3000,252.7,5
+Mercedes,2017,1640453,252435,Petrol,Dealer,Manual,First Owner,1200,105.2,5
+Toyota,2018,939675,42800,Petrol,Individual,Manual,Fourth & Above Owner,3000,226.0,7
+Maruti,2021,631500,97044,Petrol,Dealer,Manual,Fourth & Above Owner,1500,142.1,4
+Ford,2013,591154,268491,Petrol,Individual,Manual,First Owner,1800,148.9,5
+Mercedes,2021,2036998,191135,Electric,Trustmark Dealer,Manual,First Owner,1000,77.6,7
+Tata,2012,286970,134715,Petrol,Dealer,Manual,Fourth & Above Owner,2500,156.7,5
+Tata,2006,550076,281825,Petrol,Dealer,Automatic,First Owner,3000,235.8,7
+BMW,2017,1825214,18073,Diesel,Dealer,Manual,First Owner,1000,92.8,4
+Ford,2007,618722,31682,Diesel,Dealer,Manual,First Owner,1800,152.2,6
+Toyota,2020,711359,229870,Petrol,Dealer,Automatic,First Owner,1800,167.9,7
+Hyundai,2010,280169,228966,Petrol,Dealer,Manual,First Owner,2500,199.4,5
+Toyota,2011,698730,116359,Petrol,Individual,Manual,First Owner,1500,97.1,5
+Tata,2014,718156,67707,Diesel,Dealer,Automatic,First Owner,3000,181.6,4
+Tata,2013,114803,252351,Petrol,Dealer,Manual,First Owner,800,57.7,7
+Honda,2006,751989,239511,Petrol,Trustmark Dealer,Automatic,Fourth & Above Owner,3000,263.8,5
+Tata,2019,172103,236718,Diesel,Individual,Manual,Second Owner,2000,183.2,4
+Maruti,2009,164202,66428,Petrol,Dealer,Manual,Second Owner,1400,100.6,5
+Audi,2008,1570921,51601,Diesel,Individual,Manual,Second Owner,1200,95.8,5
+Ford,2008,423211,112487,Petrol,Dealer,Manual,First Owner,1800,138.3,5
+Toyota,2022,587564,154741,Petrol,Individual,Automatic,First Owner,800,61.1,5
+Audi,2008,1305939,252924,CNG,Individual,Automatic,Third Owner,1200,83.1,5
+Mercedes,2021,1664495,260153,Diesel,Individual,Automatic,First Owner,1000,65.5,5
+Hyundai,2016,428609,291372,Petrol,Dealer,Automatic,First Owner,3000,203.6,5
+Maruti,2021,444889,250430,Diesel,Individual,Automatic,Second Owner,1200,74.7,5
+Toyota,2014,651028,123788,Diesel,Dealer,Manual,First Owner,1000,67.9,7
+Audi,2005,1174665,98239,Diesel,Dealer,Manual,First Owner,1400,84.5,7
+Hyundai,2022,767812,27928,Petrol,Dealer,Manual,Fourth & Above Owner,1000,85.1,5
+Honda,2022,962646,281466,Electric,Dealer,Manual,Third Owner,800,58.1,4
+Maruti,2018,590270,63292,Petrol,Dealer,Automatic,First Owner,1800,178.1,5
+Maruti,2019,689115,30055,Petrol,Individual,Manual,Fourth & Above Owner,2500,169.4,5
+Honda,2016,559004,82912,Petrol,Trustmark Dealer,Manual,Second Owner,1000,73.8,5
+Ford,2008,824031,138660,Petrol,Dealer,Manual,Second Owner,3000,222.9,5
+Honda,2007,50622,269448,Diesel,Dealer,Manual,First Owner,1200,72.4,5
+Maruti,2016,541043,8345,Petrol,Dealer,Manual,First Owner,2500,233.9,7
+Maruti,2011,443984,161372,Petrol,Dealer,Manual,Second Owner,2500,153.2,5
+Audi,2015,1599939,92006,CNG,Dealer,Manual,Third Owner,1200,117.1,5
+Tata,2005,71521,130350,Petrol,Trustmark Dealer,Manual,Second Owner,1200,114.8,4
+Hyundai,2010,345332,165437,Petrol,Dealer,Automatic,First Owner,1800,146.6,7
+Honda,2019,427294,282590,Petrol,Dealer,Manual,First Owner,800,65.4,5
+Hyundai,2019,328453,265480,Petrol,Dealer,Manual,Second Owner,1400,120.6,5
+Honda,2015,274381,207487,Petrol,Individual,Manual,First Owner,800,60.4,5
+Mercedes,2006,1828740,98852,Diesel,Individual,Manual,First Owner,1200,103.1,5
+Maruti,2018,429257,139593,Petrol,Trustmark Dealer,Manual,First Owner,3000,185.4,5
+Tata,2006,185482,203779,Petrol,Individual,Manual,First Owner,1500,93.2,5
+Audi,2008,1488850,155553,Diesel,Dealer,Manual,Second Owner,1500,117.4,5
+Tata,2021,286877,281618,Diesel,Dealer,Manual,Second Owner,1400,114.8,4
+Tata,2007,441232,178832,Petrol,Individual,Manual,First Owner,1200,114.6,5
+Tata,2017,388843,46232,Diesel,Dealer,Manual,First Owner,1500,96.3,7
+Hyundai,2013,573695,260013,Petrol,Individual,Automatic,Second Owner,1400,130.1,5
+Honda,2011,853830,210093,Petrol,Dealer,Manual,First Owner,2500,171.0,6
+Volkswagen,2019,971941,180017,Diesel,Dealer,Automatic,First Owner,1400,106.1,5
+Mercedes,2015,2113956,14140,Petrol,Individual,Manual,Fourth & Above Owner,2500,181.7,5
+Toyota,2006,627170,84457,CNG,Individual,Manual,First Owner,1800,136.8,5
+Tata,2019,608568,15357,Petrol,Individual,Automatic,Third Owner,1500,99.0,5
+Ford,2018,674004,112672,Diesel,Dealer,Automatic,First Owner,1400,112.2,7
+Hyundai,2015,585076,122673,Petrol,Individual,Manual,Second Owner,1400,128.9,8
+Audi,2007,1561827,66633,Diesel,Dealer,Manual,First Owner,1400,108.7,5
+Toyota,2021,947151,209015,Diesel,Dealer,Manual,Fourth & Above Owner,3000,238.9,4
+Volkswagen,2016,768415,97111,Diesel,Dealer,Manual,First Owner,1400,131.5,5
+Ford,2019,1338098,70286,Petrol,Dealer,Manual,First Owner,3000,264.7,5
+Volkswagen,2020,1043564,94269,Diesel,Dealer,Manual,Fourth & Above Owner,1800,143.3,5
+Toyota,2009,501715,259635,Diesel,Dealer,Manual,First Owner,2000,140.6,5
+Tata,2010,438545,75071,Diesel,Dealer,Manual,First Owner,1200,114.5,7
+Ford,2009,512124,222095,Diesel,Dealer,Automatic,First Owner,2500,207.7,5
+Volkswagen,2007,544320,31651,Diesel,Dealer,Automatic,Second Owner,1200,82.6,7
+Audi,2005,1289385,71202,Petrol,Dealer,Automatic,First Owner,800,56.6,7
+Honda,2010,742056,49777,Petrol,Dealer,Manual,First Owner,1500,138.2,7
+Maruti,2019,509291,149066,Petrol,Individual,Automatic,Second Owner,1000,61.8,5
+Honda,2006,417464,191706,Petrol,Dealer,Automatic,First Owner,1800,179.4,5
+Toyota,2007,1086665,101158,Electric,Dealer,Manual,Fourth & Above Owner,3000,195.6,5
+Hyundai,2021,310243,273944,Diesel,Dealer,Manual,Third Owner,800,73.5,5
+Maruti,2016,558182,240647,Electric,Individual,Automatic,Second Owner,1400,106.1,5
+Mercedes,2022,1844653,281852,Petrol,Individual,Manual,Second Owner,800,63.8,8
+Audi,2019,1486397,144891,CNG,Individual,Manual,Second Owner,800,76.2,6
+Mercedes,2016,2154147,206977,Diesel,Individual,Manual,First Owner,2500,191.3,7
+Ford,2020,480325,64870,Diesel,Dealer,Manual,Second Owner,1000,81.5,7
+Maruti,2012,328561,10283,Diesel,Individual,Automatic,First Owner,800,49.6,5
+Mercedes,2018,1828940,162645,Petrol,Individual,Manual,First Owner,2500,150.2,5
+Mercedes,2021,2047968,6774,Diesel,Dealer,Manual,Second Owner,1400,97.7,5
+Volkswagen,2012,418377,204127,Diesel,Dealer,Manual,First Owner,1200,104.7,5
+Honda,2019,405416,143055,Petrol,Dealer,Manual,Third Owner,1400,90.8,7
+Volkswagen,2018,755635,97468,Petrol,Trustmark Dealer,Manual,First Owner,1500,96.8,5
+Maruti,2022,287310,281277,CNG,Individual,Manual,Second Owner,800,61.2,5
+Maruti,2011,175019,1781,CNG,Individual,Automatic,First Owner,800,68.7,5
+Toyota,2007,1061735,115586,Electric,Dealer,Manual,Second Owner,1200,106.2,4
+Volkswagen,2016,811049,290768,Diesel,Dealer,Manual,Second Owner,1800,120.8,5
+BMW,2007,1499308,7823,Petrol,Dealer,Automatic,Second Owner,800,50.5,7
+Honda,2018,920374,19489,Petrol,Dealer,Manual,First Owner,1000,97.6,5
+Maruti,2019,441738,172033,Petrol,Individual,Automatic,First Owner,2000,140.9,5
+Toyota,2018,701358,292262,Petrol,Individual,Automatic,First Owner,800,75.3,5
+Volkswagen,2011,1131588,101417,Petrol,Dealer,Automatic,Second Owner,2000,189.1,5
+Honda,2021,808286,82816,Petrol,Individual,Manual,Third Owner,1400,127.3,5
+Volkswagen,2016,711959,154335,Petrol,Dealer,Manual,First Owner,1800,120.2,8
+Mercedes,2008,1830176,276709,CNG,Trustmark Dealer,Manual,Second Owner,2500,232.2,5
+Toyota,2013,684536,152426,Petrol,Dealer,Manual,Third Owner,3000,272.3,5
+Honda,2010,650897,175023,CNG,Dealer,Automatic,First Owner,1800,151.0,5
+Tata,2020,756323,24648,Diesel,Dealer,Automatic,Second Owner,3000,220.5,5
+Ford,2006,454424,42971,Petrol,Dealer,Automatic,Second Owner,1400,98.7,5
+Ford,2012,609785,19658,Petrol,Dealer,Automatic,First Owner,1800,116.8,5
+Honda,2015,818256,22253,Petrol,Individual,Automatic,First Owner,2500,201.0,5
+Volkswagen,2017,1247784,180635,Petrol,Individual,Manual,First Owner,3000,250.2,7
+Toyota,2021,745197,158462,Diesel,Individual,Manual,Fourth & Above Owner,1200,89.2,5
+Ford,2012,588795,183650,Petrol,Dealer,Automatic,Third Owner,1000,79.0,5
+Toyota,2022,926649,211097,Petrol,Individual,Manual,Second Owner,1800,134.2,5
+Ford,2022,408505,104850,Petrol,Dealer,Manual,First Owner,1400,119.9,5
+Mercedes,2018,2326685,138924,Electric,Dealer,Manual,First Owner,800,76.8,7
+Volkswagen,2019,1197668,227058,Diesel,Individual,Automatic,First Owner,2500,166.4,7
+Mercedes,2010,1906254,134623,Diesel,Individual,Manual,First Owner,3000,225.8,5
+Ford,2015,688545,62001,Petrol,Dealer,Automatic,Second Owner,3000,196.9,7
+Tata,2017,558902,181231,Diesel,Dealer,Automatic,Fourth & Above Owner,1000,85.0,7
+Tata,2005,351441,123775,Diesel,Trustmark Dealer,Manual,Third Owner,3000,267.5,7
+Mercedes,2010,2089854,34243,Diesel,Dealer,Manual,Second Owner,2000,194.6,5
+Tata,2013,354315,153872,Electric,Dealer,Manual,First Owner,1500,106.7,5
+Ford,2012,549668,262716,Petrol,Individual,Automatic,First Owner,2000,196.0,5
+Honda,2015,755993,269854,CNG,Dealer,Automatic,First Owner,3000,187.6,7
+Mercedes,2013,2261518,172918,CNG,Dealer,Automatic,Second Owner,2500,210.3,4
+Hyundai,2021,603520,220055,Petrol,Dealer,Manual,Second Owner,1800,112.1,5
+Volkswagen,2016,426572,211129,Petrol,Individual,Manual,First Owner,1400,134.1,5
+Tata,2018,390448,209139,Electric,Individual,Manual,First Owner,800,65.0,5
+Tata,2019,978080,81257,Petrol,Individual,Automatic,First Owner,1800,156.2,5
+Maruti,2020,690128,7530,Diesel,Trustmark Dealer,Manual,First Owner,1200,111.9,7
+BMW,2005,1695793,274260,Electric,Individual,Manual,First Owner,1800,118.8,5
+Mercedes,2014,1826116,66794,Diesel,Dealer,Manual,First Owner,1800,110.8,7
+Audi,2012,1311885,211545,Petrol,Dealer,Manual,First Owner,1400,133.2,5
+Tata,2022,563386,133970,Diesel,Individual,Manual,Third Owner,1000,72.6,5
+Volkswagen,2005,818751,5135,Petrol,Individual,Manual,Second Owner,3000,195.5,5
+Hyundai,2006,161720,251870,Diesel,Individual,Manual,First Owner,1000,78.7,4
+Tata,2005,122063,90087,Petrol,Individual,Manual,First Owner,1200,100.7,5
+Hyundai,2005,91122,197103,Diesel,Dealer,Automatic,First Owner,800,49.0,5
+Ford,2013,454700,296524,Diesel,Dealer,Automatic,First Owner,2000,142.0,5
+Ford,2017,149199,280215,Diesel,Dealer,Manual,First Owner,800,49.0,6
+BMW,2005,2223229,21074,Diesel,Dealer,Automatic,First Owner,3000,230.4,5
+Honda,2017,277841,222796,Diesel,Dealer,Manual,Second Owner,800,76.6,5
+Audi,2011,1634688,68843,Diesel,Individual,Manual,Second Owner,1500,149.0,5
+Maruti,2006,935829,40901,Petrol,Individual,Automatic,First Owner,2000,171.0,5
+BMW,2010,1679860,274349,Diesel,Dealer,Automatic,Second Owner,1200,79.8,5
+Toyota,2011,518932,269050,Petrol,Dealer,Automatic,First Owner,3000,288.7,5
+Maruti,2018,779749,63987,CNG,Dealer,Manual,First Owner,2500,201.6,5
+Mercedes,2022,1843959,55400,Petrol,Dealer,Manual,Second Owner,1200,79.4,5
+Volkswagen,2019,836483,157222,Petrol,Individual,Automatic,Second Owner,1500,145.3,5
+Toyota,2006,540369,32852,Diesel,Individual,Manual,Third Owner,2000,180.6,6
+Toyota,2014,811434,120052,Petrol,Individual,Manual,Second Owner,1400,125.0,5
+BMW,2016,2216746,57481,Petrol,Individual,Automatic,Third Owner,1500,132.6,5
+Honda,2021,509055,264427,Diesel,Individual,Automatic,Third Owner,1200,81.6,7
+BMW,2012,1941700,34691,Diesel,Dealer,Automatic,Second Owner,3000,205.3,5
+Mercedes,2015,1960080,199137,Diesel,Dealer,Manual,First Owner,3000,262.6,5
+Tata,2007,717738,27170,Petrol,Dealer,Automatic,Second Owner,2000,137.6,5
+Tata,2010,413099,9438,Diesel,Trustmark Dealer,Manual,Fourth & Above Owner,1000,77.5,4
+Honda,2013,443149,283239,Petrol,Dealer,Manual,Second Owner,2000,182.6,5
+Mercedes,2010,2064209,148226,Diesel,Dealer,Manual,First Owner,2000,182.7,5
+Honda,2013,337688,272896,Diesel,Individual,Manual,Second Owner,1500,117.2,7
+Hyundai,2011,384579,56426,Diesel,Trustmark Dealer,Manual,First Owner,3000,275.1,7
+Tata,2013,333645,240968,Petrol,Individual,Automatic,First Owner,1200,112.3,5
+Toyota,2022,488268,289963,Petrol,Dealer,Manual,First Owner,1400,120.7,5
+Audi,2016,1450366,156289,Petrol,Dealer,Manual,Second Owner,800,55.3,5
+Volkswagen,2012,180306,262501,Petrol,Dealer,Manual,Third Owner,1800,127.7,5
+Mercedes,2012,2126962,220780,Petrol,Dealer,Manual,First Owner,1400,101.6,5
+Maruti,2022,50000,296138,Diesel,Dealer,Manual,First Owner,800,51.7,5
+Honda,2019,728614,147108,Petrol,Dealer,Automatic,First Owner,1000,70.9,5
+Volkswagen,2011,485646,209347,CNG,Trustmark Dealer,Automatic,Second Owner,1200,82.1,5
+Maruti,2015,898805,98756,Petrol,Dealer,Manual,First Owner,3000,234.6,8
+Volkswagen,2020,1198703,96665,Diesel,Individual,Automatic,First Owner,2500,240.8,5
+Audi,2008,1475721,132717,Diesel,Individual,Manual,First Owner,2000,128.4,7
+Maruti,2010,355417,163002,Petrol,Dealer,Manual,First Owner,1400,124.3,7
+BMW,2007,1704695,262691,Petrol,Individual,Automatic,First Owner,800,70.0,5
+Ford,2013,486624,82835,Diesel,Dealer,Manual,Second Owner,2500,159.6,6
+BMW,2014,1818302,123232,Petrol,Dealer,Automatic,First Owner,1400,135.7,5
+Tata,2018,612169,219561,CNG,Individual,Manual,Second Owner,1200,99.3,5
+Ford,2015,770873,244051,Diesel,Dealer,Automatic,First Owner,3000,223.6,5
+BMW,2022,1608314,158547,CNG,Trustmark Dealer,Manual,First Owner,1400,126.4,5
+Ford,2016,549905,44732,Petrol,Dealer,Manual,First Owner,1400,98.4,5
+Ford,2016,756835,213695,Diesel,Individual,Manual,Second Owner,3000,263.2,5
+Toyota,2017,564064,178109,Diesel,Dealer,Automatic,Third Owner,1000,61.6,5
+Honda,2017,650272,10346,Diesel,Dealer,Manual,Third Owner,1500,140.4,5
+Honda,2018,491026,263731,Petrol,Dealer,Automatic,Second Owner,1400,109.1,5
+Toyota,2008,1198376,13763,Diesel,Individual,Manual,First Owner,3000,256.4,5
+Volkswagen,2017,677972,191237,Petrol,Individual,Manual,Second Owner,1500,103.3,5
+Hyundai,2012,301159,239553,Diesel,Individual,Manual,Second Owner,3000,261.2,5
+Volkswagen,2016,886215,121987,Petrol,Dealer,Manual,First Owner,3000,272.7,5
+Maruti,2022,489356,217823,CNG,Individual,Automatic,Second Owner,1000,78.9,5
+Maruti,2010,374548,92353,Petrol,Individual,Manual,First Owner,3000,254.1,7
+Ford,2022,635679,222373,Diesel,Individual,Automatic,First Owner,1200,93.9,4
+BMW,2009,1705415,26556,CNG,Dealer,Manual,First Owner,1400,134.1,5
+BMW,2013,1616613,19099,Diesel,Individual,Manual,First Owner,800,63.9,5
+Honda,2007,499170,177168,Diesel,Individual,Automatic,First Owner,800,74.9,7
+Mercedes,2014,1651925,204058,Petrol,Dealer,Manual,First Owner,800,73.6,5
+Volkswagen,2007,537239,145302,Electric,Individual,Manual,First Owner,3000,229.3,5
+Tata,2019,712135,203041,Petrol,Individual,Automatic,First Owner,2500,173.0,5
+Audi,2005,1587666,34866,Diesel,Dealer,Automatic,Second Owner,1500,114.4,5
+BMW,2011,1859550,106400,Diesel,Dealer,Manual,Second Owner,1500,139.6,5
+Audi,2016,1910436,138488,Diesel,Dealer,Manual,First Owner,3000,207.3,5
+Ford,2021,620013,73516,Petrol,Individual,Manual,First Owner,1200,97.2,8
+Audi,2009,1655537,187987,Diesel,Individual,Manual,First Owner,1200,110.7,5
+Tata,2008,133011,295746,Diesel,Dealer,Automatic,Third Owner,2000,148.3,5
+Toyota,2016,1289676,190139,Petrol,Individual,Automatic,First Owner,3000,257.1,6
+Tata,2022,749471,159588,CNG,Individual,Manual,First Owner,1800,125.7,5
+Audi,2021,1613268,130295,Petrol,Dealer,Manual,First Owner,1000,64.4,7
+Tata,2013,193162,88969,Petrol,Individual,Manual,Second Owner,800,73.4,5
+Hyundai,2008,186160,133161,Petrol,Trustmark Dealer,Manual,First Owner,1000,64.0,6
+Ford,2006,135314,206735,Petrol,Individual,Manual,First Owner,800,56.7,5
+Volkswagen,2008,690436,142559,CNG,Individual,Manual,First Owner,3000,282.6,7
+Toyota,2006,360905,263299,Petrol,Trustmark Dealer,Manual,First Owner,2500,184.6,6
+BMW,2019,1725309,124950,Petrol,Individual,Manual,Second Owner,2000,197.8,5
+Maruti,2006,470583,77229,Petrol,Dealer,Manual,Third Owner,1200,119.0,5
+Volkswagen,2008,637001,105648,Diesel,Individual,Manual,Second Owner,2500,176.8,5
+Maruti,2010,238138,39547,Diesel,Individual,Manual,Second Owner,1000,61.6,8
+Ford,2011,500639,29795,Petrol,Individual,Manual,First Owner,1000,88.2,5
+Toyota,2014,615656,187368,Petrol,Dealer,Manual,Second Owner,1200,93.6,5
+Honda,2016,801682,22447,CNG,Individual,Manual,Second Owner,2000,128.1,4
+BMW,2007,1492135,168670,Petrol,Dealer,Manual,First Owner,800,70.6,5
+Hyundai,2017,374628,222823,Petrol,Trustmark Dealer,Automatic,Third Owner,2500,153.1,5
+Honda,2022,820152,257190,Petrol,Dealer,Automatic,First Owner,2000,189.6,8
+Ford,2012,705840,207402,Diesel,Dealer,Automatic,First Owner,1400,91.8,5
+Volkswagen,2019,816097,253419,Petrol,Dealer,Manual,Second Owner,1500,97.6,7
+Hyundai,2005,218169,230817,Diesel,Dealer,Automatic,Second Owner,800,53.6,5
+Tata,2007,585974,56077,Petrol,Individual,Automatic,Second Owner,1400,137.8,4
+Audi,2012,1491453,113782,Electric,Trustmark Dealer,Manual,First Owner,800,70.2,5
+Hyundai,2008,93796,103932,Petrol,Individual,Manual,Second Owner,800,73.6,5
+Ford,2020,663362,187339,Diesel,Dealer,Automatic,First Owner,800,60.7,8
+Mercedes,2014,1978236,99696,Petrol,Dealer,Manual,First Owner,2000,146.9,7
+Audi,2016,1719331,51939,Petrol,Individual,Manual,Fourth & Above Owner,2000,138.8,5
+Maruti,2018,553523,292660,Diesel,Trustmark Dealer,Automatic,Second Owner,1400,110.9,5
+BMW,2018,1675764,188598,Petrol,Dealer,Automatic,First Owner,1000,82.1,5
+Maruti,2006,50000,142521,CNG,Dealer,Manual,Second Owner,1200,102.3,7
+Hyundai,2009,330815,51290,CNG,Dealer,Manual,First Owner,2500,175.7,7
+Maruti,2009,500759,285890,CNG,Individual,Manual,First Owner,2500,244.9,7
+Ford,2010,390987,68990,Petrol,Individual,Automatic,First Owner,1800,120.2,5
+Tata,2017,563545,59810,Diesel,Dealer,Manual,Fourth & Above Owner,3000,295.9,5
+Volkswagen,2013,928606,119362,Petrol,Dealer,Manual,First Owner,3000,181.8,5
+BMW,2019,1924639,147295,CNG,Individual,Automatic,Second Owner,1400,110.9,5
+Maruti,2018,335460,134669,Diesel,Dealer,Manual,First Owner,800,58.7,5
+Maruti,2011,200008,197749,Diesel,Dealer,Automatic,Second Owner,800,62.4,4
+Hyundai,2006,368848,265803,Petrol,Individual,Manual,First Owner,1500,124.2,5
+Volkswagen,2011,773250,87516,Diesel,Dealer,Manual,Second Owner,1000,77.4,7
+Honda,2010,534948,75567,Petrol,Dealer,Manual,First Owner,1800,137.9,7
+Maruti,2021,563342,278181,Diesel,Individual,Manual,Second Owner,2000,178.6,5
+Ford,2006,50000,127498,Petrol,Individual,Manual,Fourth & Above Owner,800,69.9,5
+Mercedes,2007,2075385,178810,Diesel,Individual,Manual,Second Owner,1800,168.0,5
+BMW,2009,1664192,13109,Diesel,Individual,Automatic,First Owner,2500,175.0,6
+Maruti,2009,375133,285154,Diesel,Individual,Automatic,Third Owner,1500,126.6,7
+Ford,2005,497157,271931,Petrol,Individual,Automatic,First Owner,2000,166.8,7
+Ford,2012,299424,240472,Diesel,Dealer,Manual,Second Owner,1800,134.6,6
+BMW,2016,1628056,140544,Petrol,Individual,Manual,Third Owner,1400,111.2,5
+Honda,2008,172243,247183,Petrol,Trustmark Dealer,Manual,First Owner,2000,145.1,5
+Ford,2017,1077638,155455,Petrol,Dealer,Automatic,First Owner,3000,197.0,5
+Mercedes,2019,2027950,245325,Petrol,Dealer,Manual,First Owner,2000,137.1,5
+Ford,2015,838601,35518,Petrol,Dealer,Automatic,Second Owner,1500,96.3,7
+Ford,2014,421921,54909,Diesel,Dealer,Manual,Second Owner,2000,174.6,5
+Ford,2007,284279,281495,Petrol,Dealer,Automatic,First Owner,1200,103.7,5
+Tata,2018,330937,201696,Petrol,Individual,Automatic,First Owner,1000,98.0,5
+Tata,2020,656535,16282,CNG,Trustmark Dealer,Automatic,First Owner,1500,133.8,8
+Honda,2014,367223,240017,Petrol,Dealer,Manual,First Owner,1400,86.9,5
+Maruti,2014,142892,268219,Diesel,Dealer,Manual,First Owner,1500,143.1,5
+Ford,2016,404888,180526,Diesel,Dealer,Manual,Third Owner,2500,236.3,5
+Volkswagen,2013,905063,29365,CNG,Individual,Manual,First Owner,1400,108.8,5
+Maruti,2005,641366,274146,Diesel,Dealer,Manual,Third Owner,3000,250.3,5
+Honda,2009,565522,277091,Diesel,Dealer,Manual,Second Owner,2000,198.1,6
+Toyota,2012,740040,211294,Diesel,Dealer,Manual,First Owner,2000,162.6,5
+Maruti,2015,703198,117219,Petrol,Dealer,Manual,Second Owner,2500,240.5,7
+Maruti,2016,565706,57307,Diesel,Dealer,Manual,First Owner,1800,114.0,5
+Audi,2005,1251045,136565,Petrol,Individual,Manual,First Owner,2500,169.1,5
+Hyundai,2015,309753,256095,CNG,Individual,Automatic,First Owner,1200,93.2,7
+Audi,2009,1217974,35228,Petrol,Individual,Manual,First Owner,800,66.7,5
+Mercedes,2019,2166159,211748,Diesel,Dealer,Manual,First Owner,1800,166.8,5
+Tata,2009,499072,44472,Petrol,Individual,Manual,First Owner,800,79.6,7
+Tata,2016,1035107,138888,Diesel,Individual,Automatic,First Owner,3000,226.7,5
+Hyundai,2009,278647,78175,Petrol,Dealer,Manual,First Owner,1000,61.9,6
+BMW,2021,1996881,65307,CNG,Individual,Manual,First Owner,1000,92.0,5
+BMW,2021,1870251,96028,Diesel,Dealer,Manual,First Owner,2000,168.4,5
+Honda,2016,219129,143312,Petrol,Individual,Manual,First Owner,1000,67.9,5
+Hyundai,2019,879358,93493,Diesel,Dealer,Manual,First Owner,2500,199.5,7
+Maruti,2019,716360,126149,Diesel,Trustmark Dealer,Automatic,Fourth & Above Owner,1800,161.4,5
+BMW,2010,1668272,230416,Diesel,Dealer,Automatic,First Owner,2000,181.6,6
+Ford,2016,419480,203435,Petrol,Individual,Manual,Second Owner,2000,160.0,7
+Volkswagen,2022,903147,164834,Petrol,Individual,Manual,First Owner,1800,130.0,5
+Maruti,2018,853297,271403,Petrol,Individual,Manual,Third Owner,3000,296.8,5
+Mercedes,2006,1824177,182211,Petrol,Dealer,Manual,First Owner,3000,259.6,5
+Ford,2013,50000,277993,CNG,Dealer,Manual,Fourth & Above Owner,2000,152.7,5
+Ford,2009,577890,64095,Petrol,Individual,Manual,Second Owner,3000,213.7,5
+Hyundai,2005,168828,118886,Diesel,Dealer,Automatic,First Owner,1200,107.1,5
+Honda,2007,51314,286711,Petrol,Dealer,Automatic,Third Owner,1200,83.6,8
+Mercedes,2010,1632960,36292,Diesel,Individual,Manual,First Owner,800,53.5,7
+BMW,2009,1622665,75813,Diesel,Individual,Manual,First Owner,1500,121.8,7
+Hyundai,2009,118816,98136,CNG,Dealer,Manual,Second Owner,1400,100.2,7
+BMW,2005,1481526,52631,Petrol,Dealer,Manual,Third Owner,1000,85.2,5
+Hyundai,2021,1188465,10885,Petrol,Dealer,Manual,First Owner,3000,194.2,5
+Hyundai,2018,458726,186378,Petrol,Individual,Manual,First Owner,1200,103.4,7
+Hyundai,2016,844669,50812,Petrol,Individual,Automatic,Second Owner,2500,178.3,5
+Honda,2014,592736,182572,Petrol,Individual,Automatic,Second Owner,1800,108.0,8
+Hyundai,2022,724980,45900,Petrol,Trustmark Dealer,Manual,Third Owner,1500,97.6,5
+Toyota,2015,470006,279432,Petrol,Dealer,Automatic,Second Owner,800,77.9,5
+Volkswagen,2006,645584,73692,Diesel,Dealer,Manual,First Owner,1400,132.6,6
+BMW,2022,1653333,228208,Petrol,Dealer,Manual,Third Owner,1200,83.2,8
+Maruti,2011,373917,47403,Petrol,Dealer,Manual,First Owner,800,72.9,5
+Audi,2019,1487935,92170,Petrol,Trustmark Dealer,Manual,First Owner,1500,126.5,6
+Mercedes,2015,2108150,272312,Diesel,Individual,Manual,First Owner,1800,177.9,5
+Tata,2022,378445,60871,CNG,Dealer,Manual,Second Owner,1000,74.9,5
+Honda,2016,629922,33174,Diesel,Dealer,Automatic,First Owner,1200,104.7,7
+Maruti,2010,201804,231823,Diesel,Individual,Manual,Second Owner,1800,112.6,5
+Ford,2017,340862,224563,Petrol,Individual,Manual,First Owner,1400,106.2,5
+Toyota,2020,991654,138653,Diesel,Dealer,Manual,First Owner,3000,295.7,5
+Tata,2022,660369,111155,Petrol,Trustmark Dealer,Automatic,Second Owner,1500,122.3,5
+Audi,2014,1227503,289793,Petrol,Individual,Manual,First Owner,1400,100.1,5
+Maruti,2012,165713,128795,Diesel,Dealer,Automatic,First Owner,1000,64.8,5
+Tata,2022,838116,89668,CNG,Individual,Automatic,First Owner,1800,158.7,5
+Maruti,2005,50000,214397,Petrol,Dealer,Manual,Fourth & Above Owner,1000,85.8,8
+Toyota,2012,967702,146639,Diesel,Trustmark Dealer,Automatic,First Owner,2000,149.9,5
+Audi,2010,1451958,240141,Diesel,Trustmark Dealer,Manual,First Owner,1200,117.6,6
+Ford,2009,614279,97019,Petrol,Individual,Manual,First Owner,3000,182.7,5
+Hyundai,2019,704003,29803,Petrol,Individual,Automatic,First Owner,1500,108.2,5
+BMW,2019,2093545,150302,Petrol,Dealer,Manual,First Owner,2500,242.1,5
+Ford,2006,533073,149934,Petrol,Trustmark Dealer,Manual,First Owner,1800,131.1,5
+Hyundai,2005,281985,231147,Petrol,Individual,Manual,First Owner,2500,175.2,5
+Honda,2015,627778,31795,Petrol,Individual,Manual,Fourth & Above Owner,1200,97.6,5
+Volkswagen,2014,494107,271914,Petrol,Trustmark Dealer,Automatic,First Owner,1200,111.5,5
+Mercedes,2022,2275923,12093,Diesel,Trustmark Dealer,Manual,First Owner,1500,96.2,5
+Mercedes,2022,1950759,280713,Diesel,Individual,Automatic,First Owner,1200,117.3,5
+BMW,2021,2390140,274334,Electric,Dealer,Manual,First Owner,2500,229.5,5
+Audi,2012,1605978,174824,Petrol,Trustmark Dealer,Automatic,Second Owner,2500,168.1,5
+Toyota,2019,530503,164399,Diesel,Individual,Manual,First Owner,1000,88.5,7
+Audi,2012,1715297,41197,CNG,Trustmark Dealer,Manual,First Owner,1400,105.6,5
+Toyota,2021,750699,3261,Diesel,Individual,Automatic,Second Owner,800,60.9,5
+Audi,2016,1563402,158584,Petrol,Dealer,Manual,First Owner,1400,127.9,5
+Volkswagen,2012,791002,292077,Diesel,Dealer,Manual,First Owner,1400,137.9,7
+Honda,2018,706969,136450,Petrol,Individual,Manual,First Owner,3000,195.2,5
+Honda,2008,352962,41583,Petrol,Individual,Automatic,First Owner,1200,92.2,7
+Hyundai,2005,430919,161105,Diesel,Dealer,Manual,First Owner,1000,79.2,5
+Tata,2005,673287,112032,Diesel,Individual,Automatic,First Owner,3000,225.2,8
+Honda,2020,573246,207940,Petrol,Dealer,Manual,Second Owner,3000,223.6,7
+Honda,2018,384166,227727,CNG,Individual,Manual,Third Owner,800,49.7,7
+Ford,2020,523928,74869,Diesel,Dealer,Automatic,First Owner,1800,157.4,5
+Ford,2009,452173,268554,Petrol,Dealer,Automatic,First Owner,2500,193.6,5
+Hyundai,2013,581901,188116,CNG,Dealer,Automatic,First Owner,1200,81.4,5
+Tata,2006,608351,195387,Petrol,Dealer,Automatic,First Owner,3000,277.9,5
+BMW,2022,1984948,203416,Electric,Dealer,Manual,First Owner,1000,92.1,7
+Ford,2010,514660,87716,Diesel,Dealer,Manual,Third Owner,1800,143.0,4
+BMW,2013,1507889,55245,Petrol,Dealer,Manual,Second Owner,800,57.6,5
+Maruti,2005,254846,44056,Diesel,Trustmark Dealer,Automatic,Fourth & Above Owner,2000,171.0,5
+Ford,2013,55431,251736,Diesel,Individual,Automatic,Third Owner,1200,85.8,5
+Volkswagen,2020,691017,280687,Diesel,Dealer,Manual,First Owner,2000,138.9,5
+Tata,2017,373233,226683,Electric,Trustmark Dealer,Manual,First Owner,1400,124.9,7
+Hyundai,2013,569189,266972,Diesel,Dealer,Manual,First Owner,3000,184.8,5
+Maruti,2017,574445,117656,Diesel,Individual,Automatic,First Owner,1500,95.7,4
+Tata,2013,452907,18087,CNG,Individual,Manual,Third Owner,1200,72.3,5
+Volkswagen,2015,450655,294481,Diesel,Dealer,Manual,First Owner,2500,165.3,5
+Tata,2008,112378,137554,Petrol,Dealer,Manual,Third Owner,1800,113.0,5
+Volkswagen,2006,715758,183024,CNG,Dealer,Automatic,First Owner,1000,99.8,5
+Volkswagen,2010,716733,137535,Petrol,Dealer,Automatic,Third Owner,1200,85.9,6
+BMW,2018,1605219,244236,Diesel,Individual,Manual,Third Owner,2500,164.9,6
+Audi,2008,1545311,71448,CNG,Dealer,Manual,Second Owner,2000,139.3,6
+Maruti,2010,647956,5648,Diesel,Dealer,Manual,Second Owner,1800,175.4,4
+Tata,2010,371657,296767,Diesel,Dealer,Automatic,First Owner,800,64.6,8
+Toyota,2006,559024,36634,Diesel,Dealer,Automatic,Second Owner,3000,223.8,7
+Maruti,2022,814898,23054,Petrol,Individual,Manual,Fourth & Above Owner,1200,113.9,7
+Audi,2017,1691646,71028,CNG,Dealer,Manual,Second Owner,1500,113.7,4
+Maruti,2013,268501,23207,Petrol,Individual,Manual,Second Owner,2000,146.8,7
+Honda,2017,706542,231893,Petrol,Dealer,Manual,Second Owner,2000,136.6,7
+Toyota,2015,540093,82554,Petrol,Dealer,Automatic,Second Owner,1200,90.1,7
+Audi,2005,1394989,153458,Diesel,Individual,Manual,First Owner,1400,101.7,5
+BMW,2011,1592832,84276,Diesel,Dealer,Manual,Second Owner,2000,174.2,6
+Tata,2019,755596,184852,Diesel,Individual,Manual,First Owner,2500,179.0,8
+Mercedes,2005,1543429,193512,Petrol,Individual,Manual,First Owner,1000,83.1,5
+Audi,2016,1766311,9210,Petrol,Dealer,Manual,First Owner,3000,187.9,5
+Hyundai,2011,608168,45363,Petrol,Dealer,Manual,First Owner,2000,135.3,7
+Tata,2019,338484,243247,Petrol,Dealer,Manual,First Owner,2500,190.7,5
+Audi,2005,1736288,79279,Diesel,Dealer,Automatic,First Owner,1800,175.5,5
+Honda,2021,508643,192420,Petrol,Dealer,Manual,First Owner,1800,135.2,5
+Mercedes,2021,1968288,187356,Petrol,Dealer,Manual,First Owner,3000,259.7,7
+Honda,2007,685019,204196,Petrol,Dealer,Automatic,First Owner,1400,98.3,5
+Mercedes,2016,1702556,200919,Petrol,Individual,Manual,Second Owner,1500,97.6,5
+Hyundai,2010,161050,258324,Petrol,Individual,Automatic,Fourth & Above Owner,3000,187.0,5
+Tata,2015,150959,196161,Petrol,Individual,Manual,Second Owner,800,57.8,7
+BMW,2007,1356255,231363,Diesel,Dealer,Manual,Fourth & Above Owner,1400,92.8,5
+Honda,2012,709491,135393,Diesel,Dealer,Manual,Second Owner,2000,133.9,7
+Honda,2018,735917,210754,Diesel,Individual,Manual,First Owner,3000,271.3,7
+Volkswagen,2018,939473,124053,Electric,Individual,Manual,Second Owner,1800,109.1,5
+Mercedes,2014,2087773,184965,Petrol,Individual,Automatic,Second Owner,2500,205.8,5
+Ford,2006,556628,167892,Diesel,Dealer,Manual,First Owner,3000,225.5,4
+Tata,2018,823047,135832,Electric,Individual,Manual,First Owner,1400,112.4,5
+Mercedes,2013,1762792,154262,Petrol,Individual,Manual,Second Owner,800,66.0,5
+Volkswagen,2007,740349,68411,CNG,Dealer,Manual,First Owner,2500,181.3,7
+Maruti,2012,243902,286521,Petrol,Dealer,Manual,Second Owner,1000,71.8,7
+Mercedes,2020,2077424,39211,Petrol,Individual,Manual,First Owner,800,71.5,5
+BMW,2006,1997057,214981,Petrol,Dealer,Automatic,Second Owner,2000,189.7,5
+Tata,2010,758287,266888,Diesel,Dealer,Automatic,First Owner,3000,203.1,5
+Volkswagen,2016,977578,257638,Diesel,Individual,Manual,First Owner,3000,191.7,5
+Maruti,2009,50000,288139,Diesel,Trustmark Dealer,Manual,First Owner,1200,115.1,5
+Toyota,2006,443410,149049,Petrol,Dealer,Automatic,Second Owner,1800,133.2,7
+Volkswagen,2020,862400,230010,Petrol,Dealer,Automatic,Second Owner,2000,164.1,7
+Toyota,2009,856063,35542,Petrol,Dealer,Manual,Third Owner,3000,223.1,5
+Tata,2019,573033,11651,Petrol,Individual,Automatic,First Owner,1000,65.0,7
+Honda,2016,653220,100239,CNG,Dealer,Manual,Second Owner,2500,208.9,5
+Volkswagen,2008,528100,227416,Petrol,Trustmark Dealer,Automatic,First Owner,2000,162.0,6
+Hyundai,2019,337183,279859,Diesel,Dealer,Manual,First Owner,1400,95.4,5
+Toyota,2015,413715,156378,Diesel,Dealer,Manual,First Owner,1000,78.1,5
+BMW,2020,2432152,151158,Petrol,Individual,Automatic,Second Owner,2500,229.7,7
+Hyundai,2010,403184,142130,Diesel,Individual,Manual,First Owner,1500,125.4,5
+Audi,2018,1609589,256948,Petrol,Dealer,Manual,First Owner,1800,115.0,6
+Audi,2022,1935190,65200,Petrol,Dealer,Manual,Second Owner,2000,163.8,5
+Maruti,2016,593655,106848,Petrol,Trustmark Dealer,Automatic,Second Owner,800,70.5,4
+Honda,2015,654131,107022,Diesel,Dealer,Automatic,First Owner,2500,229.3,5
+Tata,2017,629091,178691,Petrol,Individual,Automatic,First Owner,1400,119.2,5
+Volkswagen,2015,691684,257453,Diesel,Dealer,Manual,First Owner,3000,198.3,5
+Ford,2020,784703,63068,Diesel,Individual,Automatic,First Owner,800,70.7,5
+BMW,2019,1553331,162445,Petrol,Individual,Manual,Second Owner,1000,87.1,5
+Toyota,2019,829332,165226,Diesel,Dealer,Manual,First Owner,1800,109.8,5
+Tata,2008,50000,138103,Diesel,Individual,Automatic,Second Owner,800,61.2,6
+Hyundai,2015,381388,225605,Petrol,Dealer,Manual,Third Owner,1400,102.6,5
+Audi,2019,1989730,204047,Petrol,Dealer,Manual,First Owner,2500,216.9,7
+BMW,2008,1453845,285929,Diesel,Individual,Manual,Fourth & Above Owner,1500,103.0,5
+Ford,2017,1058120,250768,Petrol,Dealer,Manual,First Owner,3000,250.9,5
+Volkswagen,2006,1175693,160741,Diesel,Individual,Automatic,First Owner,1800,173.8,5
+Maruti,2018,282842,95475,Petrol,Dealer,Manual,First Owner,800,73.5,5
+Ford,2008,870573,3282,Petrol,Dealer,Automatic,First Owner,1800,174.3,4
+BMW,2020,1675346,166696,Petrol,Dealer,Manual,First Owner,1800,178.5,5
+Ford,2018,387297,180510,Petrol,Dealer,Manual,First Owner,1800,108.8,5
+BMW,2019,1877520,221972,Diesel,Dealer,Manual,Second Owner,2500,212.3,5
+BMW,2007,1773608,163777,Petrol,Individual,Automatic,Third Owner,1800,137.7,7
+Mercedes,2012,1629351,169509,Diesel,Trustmark Dealer,Manual,Second Owner,1500,141.6,5
+Toyota,2020,772931,209944,CNG,Individual,Automatic,First Owner,1000,70.1,5
+Audi,2014,1495956,120006,Diesel,Dealer,Automatic,Second Owner,1400,138.9,5
+Mercedes,2008,1693520,237440,Diesel,Dealer,Manual,Second Owner,1500,126.8,7
+Volkswagen,2022,606208,205054,Petrol,Dealer,Manual,Second Owner,1400,128.4,5
+Mercedes,2006,1629751,8461,Petrol,Dealer,Automatic,Second Owner,1000,63.4,5
+Honda,2021,752853,101123,Diesel,Individual,Automatic,Third Owner,2000,134.7,5
+Honda,2017,306544,273660,Petrol,Dealer,Manual,First Owner,1000,90.3,5
+Audi,2008,1390452,149586,Diesel,Dealer,Manual,Second Owner,800,48.7,5
+Ford,2015,556923,232496,Petrol,Trustmark Dealer,Automatic,First Owner,1500,139.0,7
+Toyota,2011,313463,168860,Diesel,Dealer,Automatic,Fourth & Above Owner,800,48.4,4
+Audi,2016,1539883,207821,CNG,Dealer,Manual,First Owner,800,69.0,5
+BMW,2014,1658355,193121,CNG,Dealer,Automatic,First Owner,800,59.7,5
+Hyundai,2011,522039,37027,Diesel,Dealer,Automatic,First Owner,1800,152.0,5
+Toyota,2017,986115,174921,Diesel,Individual,Manual,Second Owner,3000,263.5,5
+Toyota,2011,667937,149930,Diesel,Dealer,Automatic,First Owner,800,59.0,5
+BMW,2021,1829560,216234,Diesel,Dealer,Manual,First Owner,1500,96.5,5
+BMW,2014,1891899,80003,Petrol,Dealer,Manual,Fourth & Above Owner,3000,188.4,5
+Maruti,2014,269268,184467,Petrol,Dealer,Manual,Third Owner,3000,250.7,5
+Audi,2008,1516365,40758,Petrol,Dealer,Manual,First Owner,800,64.7,6
+BMW,2008,2303076,83279,Electric,Individual,Automatic,First Owner,2500,224.2,5
+Honda,2011,368681,16434,Petrol,Individual,Manual,Second Owner,800,64.3,5
+Volkswagen,2005,490169,196119,Diesel,Individual,Manual,Third Owner,2500,192.2,5
+Hyundai,2016,82419,246754,Diesel,Dealer,Manual,First Owner,800,60.7,4
+Audi,2017,1676290,84555,Diesel,Individual,Manual,Second Owner,1500,91.6,5
+Tata,2014,668144,129379,Diesel,Individual,Manual,First Owner,2500,183.6,5
+Honda,2019,589961,217992,Petrol,Dealer,Automatic,Second Owner,1800,178.3,7
+Ford,2017,952793,240511,Diesel,Individual,Manual,Second Owner,3000,284.8,6
+BMW,2013,1627657,177806,Diesel,Dealer,Automatic,First Owner,800,58.5,5
+Tata,2013,768093,69803,Petrol,Dealer,Automatic,First Owner,3000,250.5,7
+BMW,2019,1511881,284456,Petrol,Individual,Manual,Third Owner,800,75.1,6
+Toyota,2014,466249,225448,Diesel,Dealer,Automatic,Second Owner,1200,93.2,5
+Honda,2014,212078,176251,Diesel,Individual,Manual,First Owner,800,48.6,7
+Toyota,2012,585658,203514,Petrol,Dealer,Manual,Second Owner,1200,75.6,5
+Maruti,2020,239764,246404,Diesel,Individual,Manual,Second Owner,1000,80.4,5
+Toyota,2021,840234,118961,Diesel,Trustmark Dealer,Manual,First Owner,1000,98.8,5
+Maruti,2009,568575,18297,Petrol,Individual,Manual,Second Owner,3000,263.2,5
+Maruti,2008,380910,265155,Electric,Dealer,Automatic,Second Owner,2500,157.1,5
+Tata,2022,317074,121234,Diesel,Dealer,Manual,Third Owner,800,54.1,5
+BMW,2008,1957329,45014,Diesel,Dealer,Automatic,First Owner,1400,127.2,7
+Ford,2011,304552,244166,Diesel,Dealer,Manual,First Owner,800,74.9,7
+Toyota,2014,560746,179570,Petrol,Dealer,Automatic,First Owner,800,67.8,7
+Honda,2022,480167,259864,Petrol,Individual,Manual,Second Owner,1400,120.1,7
+Maruti,2008,50000,274264,Petrol,Individual,Manual,Second Owner,1000,61.1,7
+BMW,2014,1590371,285996,Petrol,Trustmark Dealer,Manual,Third Owner,1200,111.8,5
+Hyundai,2005,670051,209559,Petrol,Dealer,Manual,Second Owner,3000,274.6,5
+Audi,2022,1736200,92575,CNG,Dealer,Manual,First Owner,1000,70.4,5
+Tata,2009,288709,96040,Diesel,Dealer,Automatic,Fourth & Above Owner,1400,123.7,7
+Ford,2019,625258,149510,Diesel,Trustmark Dealer,Manual,First Owner,800,54.9,5
+Mercedes,2021,1913080,180587,CNG,Individual,Automatic,Second Owner,1000,61.6,6
+Tata,2007,591891,6744,Diesel,Individual,Automatic,First Owner,1500,102.1,5
+Hyundai,2016,286934,215892,Petrol,Trustmark Dealer,Automatic,Second Owner,800,53.7,5
+Audi,2006,1256373,151871,Petrol,Individual,Manual,Second Owner,2000,147.0,6
+Hyundai,2005,143855,225834,Diesel,Dealer,Manual,Second Owner,1400,107.4,5
+Toyota,2021,844502,121906,Diesel,Dealer,Automatic,First Owner,1800,144.6,5
+Maruti,2020,837485,202260,Petrol,Individual,Automatic,First Owner,2500,197.7,5
+Ford,2009,123247,221931,Diesel,Dealer,Manual,Second Owner,1800,127.5,5
+Volkswagen,2019,742716,254593,Petrol,Dealer,Manual,Second Owner,1000,61.2,6
+Maruti,2007,50000,239746,Diesel,Trustmark Dealer,Manual,First Owner,800,67.4,5
+Volkswagen,2011,886250,8597,Diesel,Trustmark Dealer,Manual,Third Owner,2500,189.6,5
+Audi,2015,1797945,204199,Diesel,Individual,Automatic,First Owner,2500,179.9,5
+BMW,2014,2326661,209434,Electric,Individual,Manual,First Owner,3000,284.0,7
+Mercedes,2013,1906617,158489,Diesel,Individual,Manual,Second Owner,1800,161.8,5
+Honda,2018,677907,116598,CNG,Dealer,Manual,Second Owner,800,75.4,5
+Maruti,2017,128779,251100,CNG,Dealer,Manual,Fourth & Above Owner,3000,239.4,6
+Ford,2006,304965,259589,Diesel,Individual,Automatic,Second Owner,1200,78.3,5
+Hyundai,2007,435106,185233,Diesel,Individual,Automatic,First Owner,1800,158.1,7
+Ford,2011,870859,253388,Petrol,Dealer,Manual,First Owner,3000,204.7,5
+Audi,2022,1509773,134241,Petrol,Trustmark Dealer,Automatic,First Owner,1200,93.2,5
+Volkswagen,2007,353240,216164,Diesel,Dealer,Manual,First Owner,1500,93.9,5
+Hyundai,2014,419571,154124,Petrol,Dealer,Manual,Second Owner,1500,139.5,7
+Honda,2011,297191,205923,Petrol,Individual,Manual,First Owner,2000,130.1,7
+Honda,2013,1133200,9036,Electric,Dealer,Manual,First Owner,1400,134.6,5
+Maruti,2021,739495,32778,CNG,Dealer,Manual,First Owner,1400,132.4,5
+Audi,2015,1788293,155245,Diesel,Dealer,Manual,First Owner,2000,157.2,7
+BMW,2011,2033740,162475,Petrol,Individual,Automatic,First Owner,3000,269.3,5
+Audi,2018,1437868,203747,Petrol,Dealer,Manual,Third Owner,1400,118.7,7
+Volkswagen,2008,561870,19800,Petrol,Individual,Automatic,Second Owner,1400,129.0,5
+Ford,2010,50000,288516,Petrol,Individual,Manual,Second Owner,1800,139.1,6
+Honda,2014,651387,283682,Petrol,Dealer,Automatic,Second Owner,1800,164.6,5
+Ford,2011,887228,232312,Petrol,Trustmark Dealer,Automatic,First Owner,2000,157.0,5
+Ford,2017,372472,60500,CNG,Dealer,Manual,Third Owner,800,78.1,5
+Ford,2018,431245,168647,Diesel,Trustmark Dealer,Automatic,First Owner,1200,95.3,8
+Honda,2008,265649,237527,Petrol,Individual,Manual,First Owner,3000,235.5,5
+Tata,2012,577187,111659,Petrol,Trustmark Dealer,Automatic,Second Owner,1800,164.5,5
+Toyota,2009,587485,28716,Diesel,Dealer,Manual,First Owner,1800,167.2,5
+Volkswagen,2005,822076,3352,Petrol,Dealer,Manual,Second Owner,1500,123.3,5
+Tata,2008,452034,134004,CNG,Dealer,Automatic,First Owner,1200,80.6,7
+Volkswagen,2007,695514,9556,Petrol,Dealer,Manual,Second Owner,1500,118.1,7
+Hyundai,2013,336609,262973,Petrol,Individual,Manual,First Owner,800,79.0,5
+Audi,2012,1225962,137570,Petrol,Dealer,Automatic,First Owner,1200,108.1,8
+Audi,2005,1287211,208190,Petrol,Individual,Manual,Second Owner,1400,129.4,7
+Mercedes,2010,1920439,51098,Diesel,Dealer,Manual,First Owner,1500,92.0,7
+Audi,2013,1961864,141641,Diesel,Dealer,Manual,First Owner,3000,236.1,5
+Honda,2011,273102,248199,Diesel,Individual,Manual,First Owner,1400,120.2,7
+BMW,2008,1551590,127060,Petrol,Dealer,Automatic,Second Owner,1200,111.8,5
+Maruti,2017,166227,188954,Diesel,Individual,Manual,Second Owner,800,49.6,5
+Mercedes,2021,1804363,202465,Diesel,Individual,Manual,First Owner,1800,169.4,7
+Maruti,2006,466806,131544,CNG,Individual,Automatic,Fourth & Above Owner,2000,163.9,5
+Volkswagen,2009,747525,1340,Petrol,Dealer,Automatic,Third Owner,2500,169.7,5
+Maruti,2016,357294,176021,Petrol,Individual,Manual,Second Owner,800,58.2,7
+Maruti,2012,331010,83302,Diesel,Trustmark Dealer,Manual,Second Owner,1400,99.8,7
+Mercedes,2010,1612720,223740,Diesel,Individual,Automatic,First Owner,1500,121.9,5
+Hyundai,2012,469677,1138,Petrol,Dealer,Automatic,Second Owner,1000,62.1,7
+Ford,2022,215026,120619,Petrol,Individual,Manual,First Owner,800,53.1,5
+Audi,2007,1867560,100931,Petrol,Individual,Manual,First Owner,2500,231.3,5
+Audi,2016,1529745,157951,CNG,Individual,Manual,Fourth & Above Owner,1800,117.5,7
+Honda,2007,424036,38772,Petrol,Dealer,Manual,Second Owner,1500,104.0,5
+Mercedes,2010,2333842,59478,CNG,Dealer,Manual,First Owner,3000,234.4,5
+Honda,2006,505661,27762,Diesel,Individual,Automatic,First Owner,1000,80.7,5
+BMW,2016,1865244,145355,CNG,Dealer,Manual,Second Owner,2500,226.4,5
+BMW,2006,1754737,195994,Diesel,Individual,Automatic,First Owner,3000,233.7,5
+Honda,2010,227008,171492,Petrol,Dealer,Manual,First Owner,800,73.3,7
+Mercedes,2021,2375229,283363,CNG,Individual,Automatic,First Owner,2000,169.5,7
+Honda,2007,528122,75965,Petrol,Dealer,Automatic,First Owner,2500,161.3,5
+Audi,2006,1247055,178912,CNG,Dealer,Manual,Second Owner,1200,79.5,7
+Tata,2012,346561,176767,Diesel,Trustmark Dealer,Manual,First Owner,1400,108.5,5
+Toyota,2016,222259,237281,Petrol,Individual,Manual,Second Owner,1200,91.1,5
+Maruti,2008,640595,85754,Diesel,Individual,Automatic,First Owner,2000,179.5,7
+Toyota,2009,1336979,78988,Electric,Dealer,Automatic,Second Owner,3000,249.7,5
+Mercedes,2017,1956318,151023,Petrol,Individual,Manual,Fourth & Above Owner,1200,90.6,5
+Toyota,2019,402671,133379,Diesel,Individual,Manual,Second Owner,1800,120.3,5
+BMW,2020,1803358,81388,Diesel,Individual,Manual,Third Owner,2500,172.7,5
+Volkswagen,2014,782030,298572,Diesel,Dealer,Automatic,Third Owner,1800,149.4,7
+Maruti,2020,441592,240779,Petrol,Individual,Manual,First Owner,1000,76.9,5
+Ford,2016,607717,207846,Petrol,Individual,Manual,Second Owner,2000,161.2,4
+Mercedes,2021,1852985,171047,Petrol,Trustmark Dealer,Manual,Third Owner,1000,66.8,5
+Maruti,2020,480723,133212,Diesel,Dealer,Manual,First Owner,1000,86.5,5
+Toyota,2016,484547,289565,Petrol,Individual,Automatic,First Owner,1000,94.1,5
+BMW,2012,1537036,264852,CNG,Individual,Manual,Third Owner,800,56.3,5
+Hyundai,2007,358612,77021,Petrol,Dealer,Manual,Second Owner,800,63.7,7
+Tata,2020,513925,160380,Diesel,Dealer,Manual,First Owner,2000,198.0,7
+Ford,2017,886613,45789,Petrol,Dealer,Manual,First Owner,1500,110.0,5
+Tata,2012,487737,27086,Petrol,Dealer,Manual,Second Owner,1200,100.6,5
+Maruti,2009,374911,280003,Petrol,Dealer,Automatic,First Owner,800,50.9,5
+BMW,2012,1679421,8684,Petrol,Individual,Automatic,Second Owner,1800,151.6,7
+BMW,2016,1712468,92088,Diesel,Individual,Manual,Second Owner,800,50.9,8
+Toyota,2005,954994,47099,CNG,Individual,Manual,Second Owner,3000,295.1,5
+Audi,2010,1670656,67093,Diesel,Trustmark Dealer,Automatic,First Owner,1000,88.6,6
+Toyota,2022,926864,161761,Electric,Dealer,Manual,Second Owner,800,73.2,5
+Audi,2012,1977924,14893,CNG,Dealer,Manual,Second Owner,2000,176.3,4
+Audi,2011,1712425,67418,Diesel,Individual,Automatic,Second Owner,1800,150.5,4
+Ford,2005,745371,126074,Diesel,Dealer,Automatic,First Owner,1800,140.4,5
+Toyota,2020,1129109,131351,Diesel,Dealer,Automatic,First Owner,1500,141.5,5
+Hyundai,2016,607671,192083,Petrol,Dealer,Automatic,Fourth & Above Owner,1400,137.6,4
+Honda,2010,365320,39635,Diesel,Dealer,Automatic,First Owner,1400,111.9,5
+Honda,2006,329805,96071,Petrol,Individual,Manual,First Owner,1200,116.7,5
+Toyota,2018,844849,73805,Diesel,Dealer,Manual,First Owner,2500,208.3,5
+Toyota,2008,417132,265598,Diesel,Dealer,Manual,Second Owner,2000,163.1,5
+Tata,2005,87907,284022,Petrol,Dealer,Manual,First Owner,3000,234.5,5
+Ford,2022,267453,183170,Petrol,Individual,Manual,First Owner,800,54.7,5
+Toyota,2017,631064,194226,CNG,Dealer,Manual,First Owner,2000,120.3,5
+Tata,2006,313944,145063,Diesel,Individual,Manual,Second Owner,1400,97.5,5
+Audi,2013,1764688,69344,Petrol,Dealer,Manual,First Owner,2000,160.8,5
+BMW,2006,1400273,37593,Diesel,Dealer,Manual,First Owner,800,60.2,5
+BMW,2013,1927308,37304,Diesel,Individual,Manual,First Owner,1500,116.9,5
+Audi,2005,1183117,187292,Diesel,Dealer,Manual,Third Owner,1200,119.1,5
+Mercedes,2015,2233879,114613,Electric,Dealer,Automatic,First Owner,1500,111.0,7
+Tata,2007,50000,201410,Diesel,Dealer,Manual,First Owner,1400,109.3,5
+Tata,2008,436688,19354,Petrol,Trustmark Dealer,Manual,First Owner,1000,65.3,5
+Audi,2022,1597746,285334,Diesel,Dealer,Automatic,Fourth & Above Owner,1400,86.7,5
+Hyundai,2010,634800,7142,CNG,Individual,Manual,Second Owner,1200,109.2,5
+Volkswagen,2007,376866,184043,Petrol,Dealer,Manual,Fourth & Above Owner,800,66.3,5
